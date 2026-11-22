@@ -682,5 +682,41 @@
   "key": "so:steven weinberg",
   "date": "2026-11-22",
   "label": "steven weinberg"
+ },
+ {
+  "topic": "quote",
+  "key": "quote:johann wolfgang von goethe",
+  "date": "2026-11-23",
+  "label": "johann wolfgang von goethe"
+ },
+ {
+  "topic": "fact",
+  "key": "fact:von der leuchtenden qualle zum bunten gehirn",
+  "date": "2026-11-25",
+  "label": "von der leuchtenden qualle zum bunten gehirn"
+ },
+ {
+  "topic": "astro",
+  "key": "astro:das teilchen der sonnengöttin",
+  "date": "2026-11-26",
+  "label": "das teilchen der sonnengöttin"
+ },
+ {
+  "topic": "plant",
+  "key": "plant:althaea officinalis",
+  "date": "2026-11-27",
+  "label": "althaea officinalis"
+ },
+ {
+  "topic": "sa",
+  "key": "sa:kairos",
+  "date": "2026-11-28",
+  "label": "kairos"
+ },
+ {
+  "topic": "so",
+  "key": "so:j b s haldane",
+  "date": "2026-11-29",
+  "label": "j b s haldane"
  }
 ]

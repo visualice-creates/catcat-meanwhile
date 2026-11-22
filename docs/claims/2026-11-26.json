@@ -1,0 +1,66 @@
+[
+ {
+  "claim": "Das Amaterasu-Teilchen wurde am 27. Mai 2021 vom Telescope Array in Utah registriert.",
+  "source": "Telescope Array Collaboration, Science 382 (2023)"
+ },
+ {
+  "claim": "Das Ereignis löste 23 Oberflächendetektoren aus.",
+  "source": "Telescope Array Collaboration, Science 382 (2023)"
+ },
+ {
+  "claim": "Die Energie betrug etwa 2,4 × 10^20 Elektronenvolt (244 EeV).",
+  "source": "Telescope Array Collaboration, Science 382 (2023)"
+ },
+ {
+  "claim": "2,4 × 10^20 eV entsprechen rund 40 Joule (1 eV = 1,602 × 10^-19 J).",
+  "source": "Eigene Umrechnung auf Basis der CODATA-Elementarladung"
+ },
+ {
+  "claim": "Ein LHC-Proton (6,8 TeV) hat weniger als ein Zehnmillionstel dieser Energie.",
+  "source": "CERN, LHC Run 3 Strahlenergie 6,8 TeV; eigene Rechnung"
+ },
+ {
+  "claim": "Der Name Amaterasu wurde von Toshihiro Fujii (Osaka Metropolitan University) vorgeschlagen und bezieht sich auf die japanische Sonnengöttin.",
+  "source": "Pressemitteilung Osaka Metropolitan University / University of Utah, November 2023"
+ },
+ {
+  "claim": "Die Ergebnisse wurden im November 2023 in Science veröffentlicht.",
+  "source": "Telescope Array Collaboration, Science 382 (2023)"
+ },
+ {
+  "claim": "Das Telescope Array umfasst rund 700 km² mit Szintillationsdetektoren im Abstand von 1,2 km.",
+  "source": "Telescope Array Collaboration, Science 382 (2023)"
+ },
+ {
+  "claim": "Pierre Auger entdeckte 1938 ausgedehnte Luftschauer.",
+  "source": "Auger et al., Reviews of Modern Physics 11 (1939)"
+ },
+ {
+  "claim": "Das Oh-My-God-Teilchen wurde im Oktober 1991 vom Fly's-Eye-Experiment in Utah mit etwa 3,2 × 10^20 eV gemessen.",
+  "source": "Bird et al., Astrophysical Journal 441 (1995)"
+ },
+ {
+  "claim": "Die GZK-Grenze wurde 1966 von Greisen sowie von Zatsepin und Kuzmin unabhängig vorhergesagt und beruht auf der Wechselwirkung mit der kosmischen Hintergrundstrahlung.",
+  "source": "Greisen, Phys. Rev. Lett. 16 (1966); Zatsepin & Kuzmin, JETP Letters 4 (1966)"
+ },
+ {
+  "claim": "Die Ankunftsrichtung von Amaterasu weist in die Lokale Leere, ohne offensichtliche Quelle.",
+  "source": "Telescope Array Collaboration, Science 382 (2023)"
+ },
+ {
+  "claim": "Als Erklärungen werden stärkere Magnetfelder, ein schwerer Kern als Primärteilchen oder neue Physik diskutiert.",
+  "source": "Telescope Array Collaboration, Science 382 (2023)"
+ },
+ {
+  "claim": "Das Telescope Array wird mit dem Ziel einer etwa vierfachen Fläche erweitert (TAx4).",
+  "source": "Telescope Array Collaboration, Science 382 (2023)"
+ },
+ {
+  "claim": "Das Pierre-Auger-Observatorium in Argentinien umfasst rund 3000 km².",
+  "source": "Pierre Auger Collaboration, Science 357 (2017)"
+ },
+ {
+  "claim": "Auger-Daten zeigten 2017 eine Anisotropie oberhalb von 8 × 10^18 eV, die auf extragalaktischen Ursprung hinweist.",
+  "source": "Pierre Auger Collaboration, Science 357 (2017)"
+ }
+]

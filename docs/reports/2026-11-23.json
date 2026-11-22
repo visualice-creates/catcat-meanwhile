@@ -1,0 +1,33 @@
+{
+ "week": "2026-11-23",
+ "generated": "2026-11-22T21:08:17+00:00",
+ "made_now": [
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29"
+ ],
+ "failed": {
+  "2026-11-24": {
+   "topic": "paleo",
+   "problems": [
+    {
+     "claim": "Claim: „Der Posidonienschiefer von Holzmaden ist rund 183 Millionen Jahre alt (Unterjura, Toarcium).“ – Quelle: Lindgren et al. (2018), Nature 564",
+     "issue": "Die Quelle belegt die Zahl nicht. Lindgren et al. (2018) ordnen das Fossil MH 432 (Urweltmuseum Hauff, Holzmaden) dem Toarcium im Unterjura zu. Die Pressemitteilung der NC State University zur Studie spricht von „180 million years ago“, das Smithsonian Magazine von rund 178 Millionen Jahren. Die Zahl 183 Millionen Jahre wird zwar häufig für den Posidonienschiefer genannt, stammt aber nicht aus dieser Arbeit. Der Text im „body“ ist inhaltlich vertretbar, nur die Quellenangabe passt nicht.",
+     "correction": "Entweder im Text „rund 180 Millionen Jahre alt (Unterjura, Toarcium)“ schreiben und dann Lindgren et al. (2018) zitieren. Oder die Zahl 183 Millionen Jahre behalten, aber mit einer stratigrafischen Quelle oder einer Angabe des Urweltmuseums Hauff belegen. Lindgren et al. (2018) sollten nur als Beleg für das Toarcium-Alter des Fossils angegeben werden."
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input": 40015,
+  "cache_read": 367901,
+  "cache_write": 97752,
+  "output": 56464,
+  "searches": 42
+ },
+ "cost_usd": 1.35
+}
