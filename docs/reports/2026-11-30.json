@@ -1,0 +1,53 @@
+{
+ "week": "2026-11-30",
+ "generated": "2026-11-29T22:30:48+00:00",
+ "made_now": [
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06"
+ ],
+ "failed": {
+  "2026-12-01": {
+   "topic": "paleo",
+   "problems": [
+    {
+     "claim": "Claims-Eintrag: „Aus dem Posidonienschiefer von Holzmaden (ca. 183 Mio. Jahre) sind Ichthyosaurier-Muttertiere mit Embryonen bekannt.“ – Quelle: Lindgren et al., Nature 2018; Urweltmuseum Hauff",
+     "issue": "Die Aussage stimmt, aber Lindgren et al. (2018) ist dafür die falsche Quelle. Die Arbeit untersucht Haut, Blubber und Pigmente eines einzelnen Stenopterygius aus Holzmaden (Exemplar MH 432 im Urweltmuseum Hauff). Um Muttertiere mit Embryonen oder um Geburten geht es darin nicht. Diese Aussage wird nur durch die zweite Quelle gestützt, das Urweltmuseum Hauff.",
+     "correction": "Lindgren et al. 2018 bei diesem Eintrag streichen. Stattdessen das Urweltmuseum Hauff in Holzmaden angeben oder eine Fachquelle zur Fortpflanzung der Holzmadener Ichthyosaurier, etwa Böttcher (1990) in den Stuttgarter Beiträgen zur Naturkunde, Serie B. Lindgren et al. 2018 nur als Quelle für Blubber und Gegenschattierung verwenden."
+    }
+   ]
+  },
+  "2026-12-04": {
+   "topic": "plant",
+   "problems": [
+    {
+     "claim": "„Wer auf Doldenblütler wie Sellerie, Fenchel, Anis oder Koriander allergisch reagiert, sollte Kümmel nicht arzneilich anwenden“ (im Claim: Überempfindlichkeit gegen Kümmel oder andere Apiaceae ist eine Gegenanzeige)",
+     "issue": "Die Aussage stimmt, aber der Warnhinweis ist unvollständig. Die EMA/HMPC-Monographie (EMA/HMPC/715092/2013, Abschnitt 4.3) nennt als Gegenanzeige eine Überempfindlichkeit gegen den Wirkstoff, gegen andere Doldenblütler (Fenchel, Anis, Sellerie, Koriander und Dill) sowie ausdrücklich auch gegen Beifuß und Birke. Diese wichtige Kreuzallergie fehlt im Text und im Claim. Für eine vorsichtige Gesundheitsaussage reicht das nicht.",
+     "correction": "Vorschlag: „Wer auf Kümmel, andere Doldenblütler wie Sellerie, Fenchel, Anis, Koriander oder Dill oder auf Beifuß oder Birke allergisch reagiert, sollte Kümmel nicht arzneilich anwenden.“ Den Claim entsprechend ergänzen. Alles andere ist bestätigt: Arzneipflanze des Jahres 2016 (Studienkreis Würzburg), Anwendungsgebiet „bloating and flatulence“, Hinweis zu Schwangerschaft und Stillzeit, Monographie EMA/HMPC/715092/2013 (2015) samt URL, Spaltfrucht/Apiaceae und Carvon."
+    }
+   ]
+  },
+  "2026-12-06": {
+   "topic": "so",
+   "problems": [
+    {
+     "claim": "Form",
+     "issue": "schon einmal verwendet",
+     "correction": ""
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input": 36408,
+  "cache_read": 269103,
+  "cache_write": 97829,
+  "output": 58231,
+  "searches": 37
+ },
+ "cost_usd": 1.3
+}

@@ -718,5 +718,29 @@
   "key": "so:j b s haldane",
   "date": "2026-11-29",
   "label": "j b s haldane"
+ },
+ {
+  "topic": "quote",
+  "key": "quote:gotthold ephraim lessing",
+  "date": "2026-11-30",
+  "label": "gotthold ephraim lessing"
+ },
+ {
+  "topic": "fact",
+  "key": "fact:vom pottwal zum fingerabdruck",
+  "date": "2026-12-02",
+  "label": "vom pottwal zum fingerabdruck"
+ },
+ {
+  "topic": "astro",
+  "key": "astro:salz wasser und bausteine was im staub von bennu steckt",
+  "date": "2026-12-03",
+  "label": "salz wasser und bausteine was im staub von bennu steckt"
+ },
+ {
+  "topic": "sa",
+  "key": "sa:anagnorisis",
+  "date": "2026-12-05",
+  "label": "anagnorisis"
  }
 ]

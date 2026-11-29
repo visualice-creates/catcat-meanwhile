@@ -1,244 +1,6 @@
 {
- "generated": "2026-11-22T21:08:17+00:00",
+ "generated": "2026-11-29T22:30:48+00:00",
  "days": {
-  "2026-11-16": {
-   "topic": "quote",
-   "tag": "Philosophie",
-   "illu": "chess",
-   "accent": "#f2b33d",
-   "headline": "Ganz Mensch im Spiel",
-   "text": "Denn, um es endlich auf einmal herauszusagen, der Mensch spielt nur, wo er in voller Bedeutung des Worts Mensch ist, und er ist nur da ganz Mensch, wo er spielt.",
-   "author": "Friedrich Schiller",
-   "role": "Dichter, Dramatiker und Philosoph der Weimarer Klassik (1759–1805)",
-   "when": "1795 · Über die ästhetische Erziehung des Menschen, 15. Brief",
-   "sources": [
-    {
-     "title": "Friedrich Schiller: Über die ästhetische Erziehung des Menschen in einer Reihe von Briefen, 15. Brief (Die Horen, 1795)",
-     "url": ""
-    },
-    {
-     "title": "Wikipedia: Über die ästhetische Erziehung des Menschen",
-     "url": "https://de.wikipedia.org/wiki/Über_die_ästhetische_Erziehung_des_Menschen"
-    }
-   ]
-  },
-  "2026-11-17": {
-   "topic": "paleo",
-   "tag": "Dino-Dienstag",
-   "illu": "fight",
-   "accent": "#d9443a",
-   "title": "Die kämpfenden Dinosaurier: ein Augenblick aus der Kreidezeit",
-   "body": [
-    "Die meisten Fossilien erzählen von Körpern, nur wenige von Momenten. Ein Fund aus der Wüste Gobi zeigt zwei Tiere, die mitten in einer Auseinandersetzung gestorben sind: ein Velociraptor und ein Protoceratops, ineinander verkeilt. Das Stück ist als „Fighting Dinosaurs“ bekannt und gehört zu den eindrucksvollsten Dokumenten urzeitlichen Verhaltens.",
-    "## Ein Fund im Sand der Gobi",
-    "Entdeckt wurde das Fossil 1971 von einer polnisch-mongolischen Expedition an der Fundstelle Tugrikin Shiree in der südlichen Mongolei. Die Gesteine dort gehören zur Djadokhta-Formation und stammen aus der späten Kreidezeit, also aus einer Zeit vor gut 70 Millionen Jahren. Die Paläontologin Zofia Kielan-Jaworowska, die die polnischen Expeditionen jener Jahre leitete, beschrieb den Fund 1972 gemeinsam mit dem mongolischen Paläontologen Rinchen Barsbold. Heute wird das Fossil in der Mongolei aufbewahrt und gilt dort als nationaler Schatz.",
-    "## Zwei bekannte Gegner",
-    "Beide Tierarten waren zu diesem Zeitpunkt längst bekannt. Die Central Asiatic Expeditions des American Museum of Natural History unter Roy Chapman Andrews hatten in den 1920er-Jahren an den Flaming Cliffs (Bayanzag) zahlreiche Fossilien geborgen. Protoceratops andrewsi wurde 1923 von Walter Granger und William King Gregory benannt, Velociraptor mongoliensis 1924 von Henry Fairfield Osborn. Der Gattungsname Velociraptor setzt sich aus den lateinischen Wörtern für „schnell“ und „Räuber“ zusammen. Protoceratops war ein pflanzenfressender Vertreter der Horndinosaurier, etwa so groß wie ein Schaf, mit kräftigem Schnabel und knöchernem Nackenschild. Velociraptor dagegen war ein leichter, zweibeiniger Räuber aus der Gruppe der Dromaeosauriden, deutlich kleiner als die Filmversion aus „Jurassic Park“, deren Größe eher an den nordamerikanischen Verwandten Deinonychus erinnert. An den Unterarmknochen eines Velociraptor-Exemplars fanden Alan Turner, Peter Makovicky und Mark Norell 2007 Ansatzstellen für Federkiele – das Tier trug also Federn.",
-    "Auch Protoceratops hat eine bewegte Forschungsgeschichte. Die Eier, die Andrews' Expeditionen in den 1920er-Jahren an den Flaming Cliffs fanden, wurden lange Protoceratops zugeschrieben. Ein Skelett, das daneben lag, erhielt deshalb 1924 von Osborn den Namen Oviraptor, „Eierdieb“. Erst als Mark Norell und Kollegen 1994 einen Embryo in einem solchen Ei beschrieben, zeigte sich: Es handelte sich um den Nachwuchs eines Oviraptoriden. Echte Protoceratops-Eier stellten Norell und Kollegen 2020 in der Zeitschrift Nature vor – nach ihrer Analyse hatten sie eine weiche, nicht verkalkte Schale.",
-    "## Was das Fossil zeigt",
-    "Die Haltung der beiden Skelette ist der Grund für den Ruhm des Fundes. Die große Sichelkralle am Fuß des Velociraptor liegt im Halsbereich des Protoceratops. Der Protoceratops wiederum hält einen Arm des Räubers in seinem Schnabel fest. Keiner der beiden konnte sich offenbar mehr lösen. Damit ist die Szene kein Zufallsarrangement von Knochen, sondern sehr wahrscheinlich das Ende eines echten Kampfes. Für die Paläontologie ist das selten: Ob ein Raubtier ein bestimmtes Beutetier tatsächlich angegriffen hat, lässt sich sonst meist nur indirekt erschließen, etwa über Bissspuren oder Mageninhalte. Ein Skelett zeigt Bau und Größe eines Tieres; wie es sich bewegte, jagte oder wehrte, bleibt dagegen meist Gegenstand von Vergleichen mit heutigen Tieren und biomechanischen Überlegungen.",
-    "## Begraben in einem Augenblick",
-    "Dass zwei kämpfende Tiere in dieser Stellung erhalten blieben, setzt eine sehr schnelle Einbettung voraus. Die Djadokhta-Formation besteht zu großen Teilen aus Sandsteinen, die in einer trockenen Landschaft mit Dünen abgelagert wurden. Diskutiert werden deshalb vor allem zwei Erklärungen: ein Sandsturm oder eine abrutschende, durchfeuchtete Düne, die die Tiere plötzlich verschüttete. Beide Szenarien erklären, warum die Skelette nicht von Aasfressern zerstreut wurden. Welche Variante zutrifft, ist nicht abschließend geklärt; einig ist sich die Forschung darin, dass das Ende abrupt kam.",
-    "## Was der Fund über Velociraptor verrät",
-    "Der Kampf passt zu weiteren Hinweisen auf eine Beziehung zwischen den beiden Gattungen. 2010 beschrieben David Hone und Kollegen Bissspuren an Protoceratops-Knochen aus der Inneren Mongolei, die sie einem Velociraptor zuordneten. Weil die Spuren an Stellen mit wenig Fleisch lagen, deuteten sie diese eher als Fressen an einem schon weitgehend verwerteten Kadaver – Velociraptor hat also vermutlich auch Aas genutzt. Wie die Sichelkralle eingesetzt wurde, untersuchten Denver Fowler und Kollegen 2011: Ihrer Deutung nach diente sie bei Dromaeosauriden weniger zum Aufschlitzen als zum Festhalten und Niederdrücken von Beute, ähnlich wie bei heutigen Greifvögeln. Das Fossil aus Tugrikin Shiree zeigt allerdings auch, dass ein Angriff auf ein wehrhaftes Tier riskant war. Am Ende überlebte keiner der beiden – und gerade dadurch blieb ihr letzter Moment über Jahrmillionen erhalten."
-   ],
-   "source": "Kielan-Jaworowska & Barsbold 1972, Palaeontologia Polonica 27; Turner, Makovicky & Norell 2007, Science; Norell et al. 1994, Science; Norell et al. 2020, Nature; Hone et al. 2010, Palaeogeography, Palaeoclimatology, Palaeoecology; Fowler et al. 2011, PLoS ONE",
-   "sources": [
-    {
-     "title": "Kielan-Jaworowska, Z. & Barsbold, R. (1972): Narrative of the Polish-Mongolian Palaeontological Expeditions 1967–1971. Palaeontologia Polonica 27",
-     "url": ""
-    },
-    {
-     "title": "Turner, A. H., Makovicky, P. J. & Norell, M. A. (2007): Feather quill knobs in the dinosaur Velociraptor. Science 317",
-     "url": ""
-    },
-    {
-     "title": "Norell, M. A. et al. (1994): A theropod dinosaur embryo and the affinities of the Flaming Cliffs dinosaur eggs. Science 266",
-     "url": ""
-    },
-    {
-     "title": "Norell, M. A. et al. (2020): The first dinosaur egg was soft. Nature 583",
-     "url": ""
-    },
-    {
-     "title": "Hone, D. et al. (2010): New evidence for a trophic relationship between the dinosaurs Velociraptor and Protoceratops. Palaeogeography, Palaeoclimatology, Palaeoecology 291",
-     "url": ""
-    },
-    {
-     "title": "Fowler, D. W. et al. (2011): The predatory ecology of Deinonychus and the origin of flapping in birds. PLoS ONE 6",
-     "url": ""
-    }
-   ]
-  },
-  "2026-11-18": {
-   "topic": "fact",
-   "tag": "Faktenkette",
-   "illu": "balloon",
-   "accent": "#f2b33d",
-   "headline": "Vom Papiermacher zum Sonnenflugzeug",
-   "text": "Eine Kette, die mit einer Hülle aus Stoff und Papier über einem Feuer beginnt und mit einem Flugzeug endet, das ganz ohne Treibstoff um die Welt fliegt.",
-   "source": "Gillispie: The Montgolfier Brothers and the Invention of Aviation (1983); Smithsonian National Air and Space Museum; Piccard & Jones: The Greatest Adventure (1999); Piccard & Dietz: Seven Miles Down (1961); solarimpulse.com",
-   "chain": [
-    {
-     "title": "Papier aus Annonay",
-     "text": "Die Brüder Joseph-Michel und Jacques-Étienne Montgolfier stammten aus einer Papiermacherfamilie in Annonay in der Ardèche. Am 4. Juni 1783 ließen sie dort öffentlich eine große Hülle aus Stoff und Papier aufsteigen, gefüllt mit heißer Luft aus einem Feuer. Die Brüder glaubten zunächst, der Rauch selbst enthalte ein besonderes, leichtes Gas. Tatsächlich trägt schlicht die erwärmte Luft, weil sie weniger dicht ist als die kühlere Luft ringsum."
-    },
-    {
-     "title": "Schaf, Ente, Hahn",
-     "text": "Bevor ein Mensch einstieg, schickten die Montgolfiers Tiere voraus. Am 19. September 1783 stieg in Versailles ein Ballon mit einem Schaf, einer Ente und einem Hahn auf, vor den Augen von König Ludwig XVI. und Marie Antoinette. Geklärt werden sollte, ob Lebewesen in der Höhe überhaupt atmen und überleben können. Nach wenigen Minuten ging der Ballon in einem Wald nieder, die Tiere überlebten die Fahrt. Damit war der Weg für menschliche Passagiere frei."
-    },
-    {
-     "title": "Die ersten Menschen",
-     "text": "Am 21. November 1783 hoben Jean-François Pilâtre de Rozier und der Marquis d’Arlandes vom Park des Château de la Muette in Paris ab. Es war die erste freie Fahrt von Menschen in einem Luftfahrzeug. Etwa 25 Minuten dauerte sie, rund neun Kilometer legten die beiden zurück und landeten auf der Butte-aux-Cailles. Das Feuer brannte mit an Bord, und unterwegs mussten sie mit nassen Schwämmen Glutstellen an der Hülle löschen."
-    },
-    {
-     "title": "Die Konkurrenz mit Wasserstoff",
-     "text": "Nur zehn Tage später folgte die Konkurrenz: Am 1. Dezember 1783 startete der Physiker Jacques Charles gemeinsam mit Nicolas-Louis Robert im Pariser Tuileriengarten. Ihr Ballon war mit Wasserstoff gefüllt, einem Gas, das viel leichter ist als Luft und kein Feuer an Bord braucht. Die Fahrt dauerte gut zwei Stunden. Seitdem gibt es zwei Grundprinzipien: Heißluftballons, nach ihren Erfindern Montgolfièren genannt, und Gasballons, in Frankreich lange Charlières."
-    },
-    {
-     "title": "Beides zugleich",
-     "text": "Pilâtre de Rozier wollte die beiden Prinzipien vereinen: eine Gaszelle mit Wasserstoff, kombiniert mit einem Heißluftteil darunter. Mit einem solchen Ballon versuchte er im Juni 1785, den Ärmelkanal von Frankreich nach England zu überqueren. Kurz nach dem Start bei Boulogne-sur-Mer stürzte der Ballon ab; Pilâtre de Rozier und sein Begleiter Pierre Romain kamen ums Leben. Sie gelten als erste Todesopfer der Luftfahrt. Die Bauart trägt bis heute seinen Namen: Rozière."
-    },
-    {
-     "title": "Einmal um die Erde",
-     "text": "Ihren größten Auftritt hatte die Rozière mehr als 200 Jahre später. Im März 1999 starteten Bertrand Piccard und Brian Jones mit dem Ballon Breitling Orbiter 3 im Schweizer Château-d’Oex. Knapp 20 Tage später landeten sie in Ägypten, als Erste, die die Erde in einem Ballon ohne Zwischenlandung umrundet hatten. Die Hülle verband, wie einst von Pilâtre de Rozier erdacht, eine Gaszelle mit Heißluft; statt Wasserstoff diente nun das unbrennbare Helium."
-    },
-    {
-     "title": "Der Großvater in der Stratosphäre",
-     "text": "Bertrand Piccard stammt aus einer Familie von Höhen- und Tiefenforschern. Sein Großvater, der Schweizer Physiker Auguste Piccard, stieg am 27. Mai 1931 mit seinem Assistenten Paul Kipfer von Augsburg aus in einem Gasballon in die Stratosphäre, auf knapp 16 Kilometer Höhe. Möglich machte das eine luftdicht verschlossene Aluminiumkugel als Kabine, eine frühe Druckkabine. Gelandet wurde auf dem Gurgler Ferner, einem Gletscher bei Obergurgl in Tirol."
-    },
-    {
-     "title": "Ein Ballon für die Tiefsee",
-     "text": "Danach drehte Auguste Piccard das Prinzip um: Sein Bathyscaph ist im Grunde ein Ballon für das Meer. Statt Gas trägt ein großer Schwimmkörper voller Benzin, das leichter ist als Wasser und sich kaum zusammendrücken lässt; abwerfbarer Eisenballast regelt Sinken und Aufsteigen. Mit dem Bathyscaph Trieste erreichten sein Sohn Jacques Piccard und Don Walsh am 23. Januar 1960 den Grund des Challengertiefs im Marianengraben, fast 11.000 Meter unter dem Meeresspiegel."
-    },
-    {
-     "title": "Fliegen mit der Sonne",
-     "text": "Bei der Ballonumrundung war der Propanvorrat am Ende knapp geworden. Danach verfolgte Bertrand Piccard die Idee, ganz ohne Treibstoff zu fliegen. Gemeinsam mit André Borschberg steuerte er abwechselnd das einsitzige Solarflugzeug Solar Impulse 2 in Etappen um die Welt. Im Juli 2016 landete es wieder in Abu Dhabi, angetrieben allein von Sonnenenergie. Aus einer Hülle über einem Feuer in Annonay war in gut 230 Jahren eine Weltreise ohne einen Tropfen Brennstoff geworden."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Charles C. Gillispie: The Montgolfier Brothers and the Invention of Aviation 1783–1784, Princeton University Press (1983)",
-     "url": ""
-    },
-    {
-     "title": "Smithsonian National Air and Space Museum: Ballooning / Breitling Orbiter 3",
-     "url": ""
-    },
-    {
-     "title": "Bertrand Piccard, Brian Jones: The Greatest Adventure (1999)",
-     "url": ""
-    },
-    {
-     "title": "Jacques Piccard, Robert S. Dietz: Seven Miles Down (1961)",
-     "url": ""
-    },
-    {
-     "title": "Solar Impulse Foundation",
-     "url": "https://solarimpulse.com"
-    }
-   ]
-  },
-  "2026-11-19": {
-   "topic": "astro",
-   "tag": "Deep Space Walk",
-   "illu": "telescope",
-   "accent": "#4f8ef7",
-   "title": "Wird die Dunkle Energie schwächer?",
-   "body": [
-    "Seit gut einem Vierteljahrhundert gilt als ausgemacht, dass sich das Universum immer schneller ausdehnt und dass eine rätselhafte Dunkle Energie dafür verantwortlich ist. Das Standardmodell der Kosmologie behandelt sie als unveränderliche Konstante. Neue Messungen eines Instruments in Arizona deuten an, dass diese Annahme womöglich nicht hält: Die Dunkle Energie könnte im Lauf der kosmischen Geschichte schwächer geworden sein. Bewiesen ist das noch nicht. Interessant ist es aber auch so, weil es eine der Grundannahmen der modernen Kosmologie berührt.",
-    "## Eine Kraft ohne Gesicht",
-    "1998 stellten zwei unabhängige Forschungsteams fest, dass weit entfernte Supernovae vom Typ Ia lichtschwächer erscheinen als erwartet. Die Erklärung: Die Expansion des Universums beschleunigt sich. Saul Perlmutter, Brian Schmidt und Adam Riess erhielten dafür 2011 den Nobelpreis für Physik. Was die Beschleunigung antreibt, weiß bis heute niemand. Der Name Dunkle Energie beschreibt eher die Lücke als die Sache selbst.",
-    "Im Standardmodell, kurz ΛCDM genannt, steckt die Dunkle Energie in der kosmologischen Konstante Λ, die schon Albert Einstein in seine Gleichungen eingeführt hatte. Nach diesem Modell macht sie rund 70 Prozent des Energiegehalts des heutigen Universums aus und bleibt über alle Zeiten gleich stark. Das Modell beschreibt viele Beobachtungen bemerkenswert gut. Gerade deshalb fällt jede Abweichung auf.",
-    "## Fünftausend Augen auf Kitt Peak",
-    "Das Dark Energy Spectroscopic Instrument, kurz DESI, sitzt am Mayall-Teleskop auf dem Kitt Peak in Arizona. Sein Kern sind 5000 Glasfasern, die von kleinen Robotern präzise auf einzelne Galaxien und Quasare ausgerichtet werden. So kann das Instrument Tausende Spektren in einer einzigen Aufnahme erfassen. Aus jedem Spektrum lässt sich die Rotverschiebung bestimmen und damit, wie weit ein Objekt entfernt ist und wann sein Licht aufbrach. Die eigentliche Durchmusterung begann im Mai 2021.",
-    "Das Ziel ist eine dreidimensionale Karte des Universums, die einen großen Teil der kosmischen Geschichte abdeckt. Wie sich die Materie auf dieser Karte verteilt, verrät, wie schnell sich der Raum zu verschiedenen Zeiten ausgedehnt hat.",
-    "## Ein eingefrorenes Echo als Maßstab",
-    "Das wichtigste Werkzeug dafür sind die baryonischen akustischen Oszillationen. Im jungen Universum war die Materie ein heißes Plasma, durch das Schallwellen liefen. Etwa 380.000 Jahre nach dem Urknall kühlte das Universum so weit ab, dass sich Atome bildeten. Die Wellen kamen zum Stillstand, und ihr Muster blieb in der Verteilung der Materie erhalten.",
-    "Heute zeigt es sich als leicht bevorzugter Abstand zwischen Galaxien von rund 500 Millionen Lichtjahren. Dieser Abstand wirkt wie ein kosmisches Lineal, dessen Länge man aus der Physik des frühen Universums kennt. Misst man, wie groß das Lineal zu verschiedenen Epochen erscheint, lässt sich die Expansionsgeschichte rekonstruieren.",
-    "## Was die Daten andeuten",
-    "Im April 2024 stellte die DESI-Kollaboration die Auswertung ihres ersten Beobachtungsjahres vor. Im März 2025 folgte die Analyse von drei Jahren mit Daten von mehr als 14 Millionen Galaxien und Quasaren. Für sich allein passen die DESI-Messungen noch zum Standardmodell. Kombiniert man sie jedoch mit der kosmischen Hintergrundstrahlung und mit Supernova-Daten, bevorzugen die Daten ein Modell, in dem die Dunkle Energie nicht konstant ist, sondern sich mit der Zeit verändert und gegenwärtig schwächer wird.",
-    "Die statistische Stärke dieses Hinweises liegt je nach verwendetem Supernova-Katalog zwischen 2,8 und 4,2 Sigma. In der Physik gilt üblicherweise erst ein Wert von 5 Sigma als Entdeckung. Die Abhängigkeit vom Supernova-Datensatz ist zugleich ein Grund zur Vorsicht: Unerkannte systematische Effekte in einzelnen Katalogen könnten einen Teil des Signals erklären.",
-    "## Warum vorsichtig bleiben sinnvoll ist",
-    "Die Geschichte der Kosmologie kennt Signale, die mit mehr Daten verschwanden, und andere, die sich bestätigten. Bemerkenswert ist hier, dass der Hinweis zwischen dem ersten und dem dritten Datenjahr nicht schwächer wurde. Sollte er sich halten, wäre das folgenreich: Eine sich verändernde Dunkle Energie würde bedeuten, dass sie keine bloße Eigenschaft des leeren Raums ist, sondern etwas Dynamisches, für das die Physik noch keine Erklärung hat. Auch die Frage, wie sich das Universum in ferner Zukunft entwickelt, müsste dann neu gestellt werden.",
-    "DESI beobachtet weiter, und auch das europäische Weltraumteleskop Euclid, das im Juli 2023 startete, vermisst die großräumige Struktur des Kosmos. Unabhängige Methoden werden zeigen, ob die Dunkle Energie tatsächlich nachlässt oder ob das Standardmodell ein weiteres Mal standhält. Bis dahin bleibt ein offener Befund – und die Erinnerung daran, dass auch scheinbar gesicherte Konstanten überprüft werden wollen."
-   ],
-   "source": "DESI Collaboration (Adame et al.), „DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations“, JCAP 2025 (arXiv:2404.03002); DESI Collaboration (Abdul-Karim et al.), „DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints“, 2025 (arXiv:2503.14738)",
-   "sources": [
-    {
-     "title": "DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations (arXiv:2404.03002)",
-     "url": "https://arxiv.org/abs/2404.03002"
-    },
-    {
-     "title": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints (arXiv:2503.14738)",
-     "url": "https://arxiv.org/abs/2503.14738"
-    },
-    {
-     "title": "The Nobel Prize in Physics 2011",
-     "url": "https://www.nobelprize.org/prizes/physics/2011/summary/"
-    },
-    {
-     "title": "Dark Energy Spectroscopic Instrument – Projektseite",
-     "url": "https://www.desi.lbl.gov/"
-    }
-   ]
-  },
-  "2026-11-20": {
-   "topic": "plant",
-   "illu": "leaf",
-   "accent": "#47b39d",
-   "name": "Efeu",
-   "latin": "Hedera helix",
-   "effect": "Zubereitungen aus Efeublättern werden als schleimlösendes Mittel bei Husten mit Auswurf eingesetzt.",
-   "text": "Der immergrüne Efeu blüht ungewöhnlich spät, meist zwischen September und November, und ist damit eine wichtige späte Nahrungsquelle für Insekten. Arzneilich genutzt werden Zubereitungen aus den Blättern, vor allem Trockenextrakte in Hustensäften. Die Pflanze selbst ist giftig, besonders die Beeren, und ihr Saft kann die Haut reizen. Efeu-Präparate sind für Kinder unter zwei Jahren nicht geeignet, in Schwangerschaft und Stillzeit wird von der Anwendung abgeraten; als Nebenwirkung sind Magen-Darm-Beschwerden möglich.",
-   "sources": [
-    {
-     "title": "European Medicines Agency (HMPC): European Union herbal monograph on Hedera helix L., folium",
-     "url": "https://www.ema.europa.eu/en/medicines/herbal/hederae-helicis-folium"
-    },
-    {
-     "title": "Wichtl, M. (Hrsg.): Teedrogen und Phytopharmaka, Wissenschaftliche Verlagsgesellschaft Stuttgart",
-     "url": ""
-    }
-   ]
-  },
-  "2026-11-21": {
-   "topic": "sa",
-   "word": "Tohuwabohu",
-   "kind": "Substantiv",
-   "meaning": "Ein Tohuwabohu ist ein völliges Durcheinander, ein heilloses Chaos.",
-   "origin": "Das Wort stammt aus dem hebräischen „tohu wa-bohu“ im zweiten Vers der Bibel (Genesis 1,2), wo es den ungeordneten Zustand der Erde vor der Schöpfung beschreibt.",
-   "sources": [
-    {
-     "title": "Duden online: Tohuwabohu",
-     "url": "https://www.duden.de/rechtschreibung/Tohuwabohu"
-    },
-    {
-     "title": "DWDS – Digitales Wörterbuch der deutschen Sprache: Tohuwabohu",
-     "url": "https://www.dwds.de/wb/Tohuwabohu"
-    },
-    {
-     "title": "Die Bibel, Genesis 1,2 (Lutherübersetzung)",
-     "url": ""
-    }
-   ]
-  },
-  "2026-11-22": {
-   "topic": "so",
-   "text": "Das Bemühen, das Universum zu verstehen, gehört zu den ganz wenigen Dingen, die das menschliche Leben ein wenig über das Niveau einer Farce hinausheben und ihm etwas von der Anmut einer Tragödie verleihen.",
-   "author": "Steven Weinberg",
-   "when": "1977 · The First Three Minutes, Epilog (eigene Übersetzung aus dem Englischen)",
-   "sources": [
-    {
-     "title": "Steven Weinberg: The First Three Minutes. A Modern View of the Origin of the Universe. New York: Basic Books, 1977 (Epilog)",
-     "url": ""
-    },
-    {
-     "title": "The Nobel Prize in Physics 1979 – NobelPrize.org",
-     "url": "https://www.nobelprize.org/prizes/physics/1979/summary/"
-    }
-   ]
-  },
   "2026-11-23": {
    "topic": "quote",
    "tag": "Literatur",
@@ -446,6 +208,161 @@
     {
      "title": "Wikiquote: J. B. S. Haldane",
      "url": "https://en.wikiquote.org/wiki/J._B._S._Haldane"
+    }
+   ]
+  },
+  "2026-11-30": {
+   "topic": "quote",
+   "tag": "Philosophie",
+   "illu": "path",
+   "accent": "#c98a4b",
+   "headline": "Die Mühe zählt",
+   "text": "Nicht die Wahrheit, in deren Besitz irgend ein Mensch ist, oder zu sein vermeinet, sondern die aufrichtige Mühe, die er angewandt hat, hinter die Wahrheit zu kommen, macht den Wert des Menschen.",
+   "author": "Gotthold Ephraim Lessing",
+   "role": "Dichter, Kritiker und Denker der deutschen Aufklärung (1729–1781)",
+   "when": "1778 · Eine Duplik",
+   "sources": [
+    {
+     "title": "Gotthold Ephraim Lessing: Eine Duplik, Braunschweig 1778",
+     "url": ""
+    },
+    {
+     "title": "Gotthold Ephraim Lessing – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gotthold_Ephraim_Lessing"
+    }
+   ]
+  },
+  "2026-12-02": {
+   "topic": "fact",
+   "tag": "Faktenkette",
+   "illu": "whale",
+   "accent": "#4f8ef7",
+   "headline": "Vom Pottwal zum Fingerabdruck",
+   "text": "Wie der Kopfinhalt eines Wals zur Lichteinheit wurde und am Ende ein Mordfall in Argentinien aufgeklärt werden konnte.",
+   "source": "Whitehead: Sperm Whales (2003) · Metropolis Gas Act (1860) · BIPM: SI-Broschüre, 9. Aufl. (2019) · Purkyně: Commentatio de examine physiologico organi visus et systematis cutanei (1823) · Galton: Finger Prints (1892) · Cole: Suspect Identities (2001)",
+   "chain": [
+    {
+     "title": "Der Pottwal",
+     "text": "Im massigen Kopf des Pottwals liegt das Spermaceti-Organ, gefüllt mit einer wachsartigen, ölhaltigen Substanz, dem Walrat. Walfänger hielten sie einst für Samenflüssigkeit. Daher stammen der englische Name „sperm whale“ und der Begriff Spermaceti, wörtlich etwa „Samen des Wals“. Welche Aufgaben das Organ genau erfüllt, wird bis heute diskutiert; eine wichtige Rolle spielt es bei der Erzeugung der lauten Klicklaute, mit denen sich die Tiere in der Tiefe orientieren."
+    },
+    {
+     "title": "Kerzen aus Walrat",
+     "text": "Im 18. und 19. Jahrhundert war Walrat ein begehrter Rohstoff. Kerzen daraus galten als besonders hochwertig: Sie brannten hell, gleichmäßig und mit wenig Rauch, und sie blieben auch bei Wärme formstabil. Ein großer Teil des amerikanischen Walfangs, etwa von Häfen wie Nantucket und New Bedford aus, zielte auf Pottwale. Gerade weil Walratkerzen so gleichmäßig brannten, eigneten sie sich für eine Aufgabe, an die zunächst niemand gedacht hatte: als Maßstab."
+    },
+    {
+     "title": "Licht nach Gesetz",
+     "text": "Als London im 19. Jahrhundert mit Gaslicht beleuchtet wurde, musste geregelt werden, wie hell das gelieferte Gas brennen sollte. Der Metropolis Gas Act von 1860 legte dafür eine Bezugsgröße fest: eine Walratkerze, von der sechs Stück ein Pfund wiegen und die 120 Grains pro Stunde verbrennt. Die Leuchtkraft einer Gasflamme wurde in „candles“ angegeben, also als Vielfaches dieser Normkerze. So wurde ein Walprodukt zur Messlatte für Licht."
+    },
+    {
+     "title": "Die Candela",
+     "text": "Kerzen sind als Norm jedoch unzuverlässig, deshalb suchte man nach Besserem. 1948 erhielt die neue internationale Lichteinheit von der Generalkonferenz für Maß und Gewicht den Namen Candela, lateinisch für Kerze. Seit 1979 ist sie über Strahlung definiert: Bezugspunkt ist monochromatisches Licht der Frequenz 540 Billionen Hertz mit einer Strahlstärke von 1/683 Watt pro Steradiant. Die Candela ist heute eine der sieben Basiseinheiten des Internationalen Einheitensystems."
+    },
+    {
+     "title": "Warum ausgerechnet Grün",
+     "text": "Die Frequenz ist nicht zufällig gewählt. 540 Terahertz entsprechen einer Wellenlänge von rund 555 Nanometern, einem gelblichen Grün. In diesem Bereich ist das menschliche Auge bei Tageslicht am empfindlichsten. Die Candela ist damit an die Wahrnehmung gekoppelt: Sie beschreibt, wie hell Licht einem durchschnittlichen menschlichen Auge erscheint, und nicht bloß, wie viel Energie es transportiert. Bei Tag sind dafür vor allem die Zapfen der Netzhaut zuständig."
+    },
+    {
+     "title": "Blau in der Dämmerung",
+     "text": "Bei schwachem Licht ändert sich das. Dann übernehmen die Stäbchen der Netzhaut, deren Empfindlichkeit bei etwa 507 Nanometern am höchsten ist, also weiter im Blaugrünen. Rote Blüten wirken in der Abenddämmerung deshalb früher dunkel als blaue, die noch vergleichsweise hell erscheinen. Dieses Phänomen heißt Purkinje-Effekt. Benannt ist es nach dem böhmischen Physiologen Jan Evangelista Purkyně, der die Beobachtung im frühen 19. Jahrhundert beschrieb."
+    },
+    {
+     "title": "Muster auf der Haut",
+     "text": "Purkyně interessierte sich nicht nur für das Sehen. 1823 legte er an der Universität Breslau eine lateinische Schrift vor, die sich mit dem Auge und mit der Haut befasste. Darin beschrieb er die Linienmuster an den Fingerkuppen und ordnete sie in neun Grundtypen, darunter Bögen, Schleifen und Wirbel. Eine Nutzung zur Identifizierung von Personen schlug er nicht vor. Doch es war eine der ersten systematischen Einteilungen von Fingerabdrücken."
+    },
+    {
+     "title": "Galton und die Linien",
+     "text": "Rund siebzig Jahre später griff der britische Naturforscher Francis Galton, ein Halbcousin von Charles Darwin, das Thema auf. In seinem Buch „Finger Prints“ von 1892 argumentierte er, dass die Muster ein Leben lang unverändert bleiben und sich von Mensch zu Mensch unterscheiden. Seine Einteilung in Bögen, Schleifen und Wirbel wirkt bis heute nach. Fast zur selben Zeit arbeitete in Argentinien ein Polizeibeamter an einem eigenen System."
+    },
+    {
+     "title": "Ein Daumen im Blut",
+     "text": "Dieser Beamte war Juan Vucetich in La Plata. 1892 wurden in der Küstenstadt Necochea zwei Kinder ermordet; ihre Mutter, Francisca Rojas, beschuldigte einen Nachbarn. Ein Ermittler fand einen blutigen Daumenabdruck an einem Türrahmen und verglich ihn nach Vucetichs Methode. Er stammte von Rojas selbst, die daraufhin gestand. Der Fall gilt als einer der ersten, die mithilfe eines Fingerabdrucks aufgeklärt wurden. Am Anfang dieser Kette stand ein Wal."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hal Whitehead: Sperm Whales. Social Evolution in the Ocean, University of Chicago Press (2003)",
+     "url": ""
+    },
+    {
+     "title": "Metropolis Gas Act 1860 (23 & 24 Vict. c. 125)",
+     "url": ""
+    },
+    {
+     "title": "BIPM: Das Internationale Einheitensystem (SI-Broschüre), 9. Auflage (2019)",
+     "url": "https://www.bipm.org/en/publications/si-brochure"
+    },
+    {
+     "title": "Jan Evangelista Purkyně: Commentatio de examine physiologico organi visus et systematis cutanei, Breslau (1823)",
+     "url": ""
+    },
+    {
+     "title": "Francis Galton: Finger Prints, Macmillan, London (1892)",
+     "url": ""
+    },
+    {
+     "title": "Simon A. Cole: Suspect Identities. A History of Fingerprinting and Criminal Identification, Harvard University Press (2001)",
+     "url": ""
+    }
+   ]
+  },
+  "2026-12-03": {
+   "topic": "astro",
+   "tag": "Deep Space Walk",
+   "illu": "lander",
+   "accent": "#c98a4b",
+   "title": "Salz, Wasser und Bausteine: Was im Staub von Bennu steckt",
+   "body": [
+    "Gut 120 Gramm dunkles Gestein und Staub, eingesammelt auf einem Asteroiden und in einer Kapsel zur Erde gebracht. Mehr ist es nicht. Und doch erzählt diese kleine Probe vom Asteroiden Bennu eine erstaunliche Geschichte: von salzigem Wasser, das vor Milliarden Jahren in einem fernen Gesteinskörper verdunstete, und von Molekülen, die auf der Erde zu den Grundbausteinen des Lebens gehören.",
+    "## Eine Reise von sieben Jahren",
+    "Die NASA-Sonde OSIRIS-REx startete im September 2016. Ihr Ziel war Bennu, ein erdnaher, kohlenstoffreicher Asteroid mit einem Durchmesser von rund 500 Metern. Im Oktober 2020 setzte die Sonde für wenige Sekunden auf der Oberfläche auf, wirbelte mit einem Gasstoß Material auf und fing es ein. Am 24. September 2023 landete die Probenkapsel in der Wüste von Utah.",
+    "Das Ziel der Mission waren mindestens 60 Gramm Material gewesen. Als das Team die Kapsel am Johnson Space Center in Houston vollständig geöffnet und den Inhalt gewogen hatte, kam es auf 121,6 Gramm – etwa das Doppelte. Die Proben werden dort unter Stickstoff aufbewahrt, damit sie möglichst wenig mit der irdischen Luft reagieren.",
+    "## Warum ausgerechnet ein Asteroid",
+    "Kohlenstoffreiche Asteroiden gelten als weitgehend unveränderte Überreste aus der Frühzeit des Sonnensystems. Meteoriten aus solchem Material fallen zwar regelmäßig auf die Erde, doch auf dem Weg durch die Atmosphäre und am Boden verändern sie sich, nehmen Wasser auf und werden von irdischen Stoffen verunreinigt. Eine direkt eingesammelte Probe bietet die Chance, das Material so zu untersuchen, wie es im All vorliegt. Gerade empfindliche Salze und organische Verbindungen lassen sich so mit größerer Sicherheit dem Asteroiden selbst zuordnen.",
+    "## Bausteine des Lebens im Gestein",
+    "Im Januar 2025 erschienen gleich zwei Studien zu den Proben. Ein Team um Daniel Glavin und Jason Dworkin vom Goddard Space Flight Center der NASA berichtete in der Fachzeitschrift Nature Astronomy über die organischen Stoffe im Bennu-Material. Gefunden wurden 14 der 20 Aminosäuren, aus denen Lebewesen auf der Erde ihre Proteine aufbauen. Dazu kamen alle fünf Nukleobasen, die in DNA und RNA die genetische Information tragen: Adenin, Guanin, Cytosin, Thymin und Uracil.",
+    "Auffällig war außerdem ein hoher Gehalt an Ammoniak. Ammoniak kann in chemischen Reaktionen zusammen mit anderen Verbindungen zur Bildung von Aminosäuren beitragen. Wichtig ist dabei die Einordnung: Die Funde sind kein Hinweis auf Leben auf Bennu. Sie zeigen, dass solche Moleküle ohne Lebewesen entstehen können und dass Asteroiden sie im frühen Sonnensystem womöglich weit verbreitet haben – auch auf die junge Erde.",
+    "## Eine ausgetrocknete Salzlake im All",
+    "Die zweite Studie, geleitet von Tim McCoy vom Smithsonian National Museum of Natural History und erschienen in der Zeitschrift Nature, richtete den Blick auf die Minerale. Das Team fand eine Abfolge von Salzen, wie sie entsteht, wenn salzhaltiges Wasser nach und nach verdunstet. Insgesamt identifizierten die Forschenden elf Minerale dieser Art, darunter Kochsalz (Halit) und das Natriumcarbonat Trona.",
+    "Solche Abfolgen kennt man auf der Erde von ausgetrockneten Salzseen. Bennu selbst ist dafür zu klein; die Forschenden gehen davon aus, dass der Asteroid ein Bruchstück eines größeren Mutterkörpers ist. In diesem gab es einst flüssiges Wasser, in dem sich Salze lösten und organische Chemie ablaufen konnte. Einige der gefundenen Salze reagieren leicht mit Feuchtigkeit aus der Luft. In Meteoriten, die auf der Erde lagen, wären sie vermutlich verändert worden – ein Grund, warum die frische Probe so aufschlussreich ist.",
+    "Ein Vergleich drängt sich auf: Auch die japanische Raumsonde Hayabusa2 brachte Material von einem kohlenstoffreichen Asteroiden zurück, von Ryugu. Darin wies ein Team um Yasuhiro Oba 2023 die Nukleobase Uracil nach. Zwei Asteroiden, zwei Missionen, ein ähnliches Bild.",
+    "## Was offen bleibt",
+    "Die große Frage, wie aus solchen Bausteinen tatsächlich Leben entstand, beantworten die Proben nicht. Ein Detail beschäftigt die Fachleute besonders: Viele Aminosäuren kommen in zwei spiegelbildlichen Formen vor, einer links- und einer rechtshändigen. Das Leben auf der Erde nutzt in Proteinen fast ausschließlich die linkshändige Variante. In den Bennu-Proben lagen die beiden Formen nach den Analysen von Glavin und Kollegen ungefähr zu gleichen Teilen vor. Woher die einseitige Vorliebe des irdischen Lebens stammt, bleibt damit eine offene Frage.",
+    "Ein großer Teil des Materials ist bewusst für künftige Generationen zurückgelegt worden, für Messmethoden, die es heute noch nicht gibt. Die Sonde selbst ist längst weitergeflogen: Unter dem neuen Namen OSIRIS-APEX ist sie zum Asteroiden Apophis unterwegs, den sie 2029 erreichen soll. Und Bennu zieht weiter seine Bahn um die Sonne, ein unscheinbarer Brocken, der ein Stück Chemiegeschichte des Sonnensystems in sich trägt."
+   ],
+   "source": "Glavin, Dworkin et al., Nature Astronomy 2025; McCoy et al., Nature 2025; Oba et al., Nature Communications 2023",
+   "sources": [
+    {
+     "title": "Glavin, D. P., Dworkin, J. P. et al. (2025): Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nature Astronomy",
+     "url": ""
+    },
+    {
+     "title": "McCoy, T. J. et al. (2025): An evaporite sequence from ancient brine recorded in Bennu samples. Nature",
+     "url": ""
+    },
+    {
+     "title": "Oba, Y. et al. (2023): Uracil in the carbonaceous asteroid (162173) Ryugu. Nature Communications",
+     "url": ""
+    },
+    {
+     "title": "NASA: OSIRIS-REx Mission",
+     "url": "https://science.nasa.gov/mission/osiris-rex/"
+    }
+   ]
+  },
+  "2026-12-05": {
+   "topic": "sa",
+   "word": "Anagnorisis",
+   "kind": "Substantiv",
+   "meaning": "Der Moment des Wiedererkennens in einer Erzählung oder einem Drama, in dem eine Figur ihre wahre Lage, die Identität eines anderen Menschen oder sich selbst plötzlich erkennt.",
+   "origin": "Aus dem Altgriechischen ἀναγνώρισις (anagnṓrisis, „Wiedererkennung“); als Begriff der Dramentheorie von Aristoteles in seiner „Poetik“ geprägt.",
+   "sources": [
+    {
+     "title": "Aristoteles: Poetik. Griechisch/Deutsch, übersetzt und herausgegeben von Manfred Fuhrmann, Reclam, Stuttgart 1982",
+     "url": ""
+    },
+    {
+     "title": "Gero von Wilpert: Sachwörterbuch der Literatur, Kröner Verlag, Stuttgart (8. Auflage 2001)",
+     "url": ""
     }
    ]
   }
