@@ -742,5 +742,47 @@
   "key": "sa:anagnorisis",
   "date": "2026-12-05",
   "label": "anagnorisis"
+ },
+ {
+  "topic": "quote",
+  "key": "quote:rainer maria rilke",
+  "date": "2026-12-07",
+  "label": "rainer maria rilke"
+ },
+ {
+  "topic": "paleo",
+  "key": "paleo:die letzten mammuts von der wrangelinsel",
+  "date": "2026-12-08",
+  "label": "die letzten mammuts von der wrangelinsel"
+ },
+ {
+  "topic": "fact",
+  "key": "fact:vom eisberg zum tennis auf dem bildschirm",
+  "date": "2026-12-09",
+  "label": "vom eisberg zum tennis auf dem bildschirm"
+ },
+ {
+  "topic": "astro",
+  "key": "astro:die sonde die die sonne berührt",
+  "date": "2026-12-10",
+  "label": "die sonde die die sonne berührt"
+ },
+ {
+  "topic": "plant",
+  "key": "plant:pimpinella anisum",
+  "date": "2026-12-11",
+  "label": "pimpinella anisum"
+ },
+ {
+  "topic": "sa",
+  "key": "sa:weltschmerz",
+  "date": "2026-12-12",
+  "label": "weltschmerz"
+ },
+ {
+  "topic": "so",
+  "key": "so:james jeans britischer physiker astronom und mathematiker 1877 1946",
+  "date": "2026-12-13",
+  "label": "james jeans britischer physiker astronom und mathematiker 1877 1946"
  }
 ]

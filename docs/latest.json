@@ -1,216 +1,6 @@
 {
- "generated": "2026-11-29T22:30:48+00:00",
+ "generated": "2026-12-06T22:27:13+00:00",
  "days": {
-  "2026-11-23": {
-   "topic": "quote",
-   "tag": "Literatur",
-   "illu": "steps",
-   "accent": "#f2b33d",
-   "headline": "Wissen und Tun",
-   "text": "Es ist nicht genug, zu wissen, man muß auch anwenden; es ist nicht genug, zu wollen, man muß auch tun.",
-   "author": "Johann Wolfgang von Goethe",
-   "role": "Deutscher Dichter, Naturforscher und Staatsminister in Weimar (1749–1832)",
-   "when": "1829 · Wilhelm Meisters Wanderjahre, Aus Makariens Archiv",
-   "sources": [
-    {
-     "title": "Johann Wolfgang von Goethe: Wilhelm Meisters Wanderjahre oder die Entsagenden, Ausgabe letzter Hand, 1829 (Aus Makariens Archiv)",
-     "url": ""
-    },
-    {
-     "title": "Johann Wolfgang von Goethe: Maximen und Reflexionen (Hamburger Ausgabe, Bd. 12)",
-     "url": ""
-    },
-    {
-     "title": "Neue Deutsche Biographie, Artikel »Goethe, Johann Wolfgang von«",
-     "url": ""
-    }
-   ]
-  },
-  "2026-11-25": {
-   "topic": "fact",
-   "tag": "Faktenkette",
-   "illu": "jellyfish",
-   "accent": "#47b39d",
-   "headline": "Von der leuchtenden Qualle zum bunten Gehirn",
-   "text": "Ein grünes Leuchten am Rand einer Qualle führt über einen winzigen Wurm bis zu Gehirnen, deren Nervenzellen in vielen Farben schimmern.",
-   "source": "Shimomura et al., J. Cell. Comp. Physiol. 1962 · Prasher et al., Gene 1992 · Chalfie et al., Science 1994 · Brenner, Genetics 1974 · White et al., Phil. Trans. R. Soc. B 1986 · C. elegans Sequencing Consortium, Science 1998 · Livet et al., Nature 2007 · nobelprize.org (2002, 2008)",
-   "chain": [
-    {
-     "title": "Eine Qualle mit Leuchtrand",
-     "text": "Vor der Pazifikküste Nordamerikas treibt Aequorea victoria, eine fast durchsichtige Qualle. Wird sie gereizt, leuchtet ein schmaler Ring am Rand ihres Schirms grünlich auf. Dieses Leuchten erzeugt das Tier selbst; es ist Biolumineszenz, also Licht aus einer chemischen Reaktion im eigenen Körper. Lange war unklar, welche Stoffe dahinterstecken. Die Antwort fand ein japanischer Chemiker, der dafür Sommer für Sommer an die Küste des US-Bundesstaats Washington reiste."
-    },
-    {
-     "title": "Quallenfang in Friday Harbor",
-     "text": "Osamu Shimomura begann 1961 an den Friday Harbor Laboratories der University of Washington, zusammen mit Frank Johnson von der Princeton University, große Mengen dieser Quallen zu sammeln. Aus den abgeschnittenen Leuchtringen extrahierten sie die verantwortlichen Substanzen. 1962 beschrieben Shimomura, Johnson und Saiga ein Protein, das sie Aequorin nannten. In derselben Arbeit erwähnten sie beiläufig ein zweites Protein, das unter Licht grün fluoreszierte. Es sollte später wichtiger werden als das eigentliche Ziel der Suche."
-    },
-    {
-     "title": "Blau wird Grün",
-     "text": "Aequorin leuchtet blau, sobald es Calciumionen bindet. Deshalb wurde es bald als Messinstrument genutzt, um Calcium in lebenden Zellen sichtbar zu machen. Die Qualle selbst erscheint aber grün: Die Energie des blauen Lichts geht auf das zweite Protein über, das sie als grünes Licht wieder abgibt. Dieses Protein erhielt den Namen grün fluoreszierendes Protein, kurz GFP. Seine besondere Eigenschaft: Es braucht für sein Leuchten kein Calcium und keinen Zusatzstoff."
-    },
-    {
-     "title": "Ein Gen zum Ausleihen",
-     "text": "Der leuchtende Teil des GFP, das Chromophor, bildet sich aus drei Aminosäuren in der Kette des Proteins selbst; dazu genügt Sauerstoff. Das bedeutete: Wer das Gen kennt, könnte das Leuchten womöglich in andere Lebewesen übertragen. 1992 veröffentlichten Douglas Prasher und Kollegen in der Fachzeitschrift Gene die Sequenz des GFP-Gens aus Aequorea victoria. Damit lag die Bauanleitung vor. Offen blieb, ob das Protein auch in fremden Zellen ohne Hilfe der Qualle korrekt leuchten würde."
-    },
-    {
-     "title": "Der Wurm leuchtet",
-     "text": "Martin Chalfie an der Columbia University probierte es aus. 1994 berichtete er mit Kollegen in Science, dass GFP sowohl in Bakterien als auch im Fadenwurm Caenorhabditis elegans grün leuchtet. Im Wurm schaltete das Team das Gen in bestimmten Nervenzellen an, die auf Berührung reagieren, und konnte diese Zellen im lebenden Tier sehen. GFP wurde damit zu einer Art Markierung, die zeigt, wo und wann ein Gen aktiv ist. Dass ausgerechnet dieser Wurm gewählt wurde, war kein Zufall."
-    },
-    {
-     "title": "Ein Modell aus einem Millimeter",
-     "text": "C. elegans ist als erwachsenes Tier etwa einen Millimeter lang und durchsichtig, sodass sich jede Zelle unter dem Mikroskop betrachten lässt. Der südafrikanische Biologe Sydney Brenner hatte ihn in den 1960er Jahren als Modellorganismus ausgewählt, um zu verstehen, wie Gene Entwicklung und Nervensystem steuern. 1974 legte er in der Fachzeitschrift Genetics die grundlegende Arbeit zur Genetik des Wurms vor. Für Forschung mit einem Leuchtprotein war ein durchsichtiges Tier ideal."
-    },
-    {
-     "title": "Jede Zelle gezählt",
-     "text": "Ein erwachsener zwittriger Wurm besitzt 959 Körperzellen, und ihre Herkunft ist bei allen Tieren gleich. John Sulston verfolgte unter dem Mikroskop, aus welcher Teilung jede einzelne dieser Zellen hervorgeht. Dabei zeigte sich, dass einige Zellen planmäßig absterben. H. Robert Horvitz fand Gene, die diesen programmierten Zelltod steuern. 2002 erhielten Brenner, Horvitz und Sulston dafür den Nobelpreis für Physiologie oder Medizin. Programmierter Zelltod spielt auch beim Menschen eine wichtige Rolle."
-    },
-    {
-     "title": "Ein Nervensystem als Schaltplan",
-     "text": "Auch das Nervensystem des Wurms wurde vollständig vermessen. 1986 veröffentlichten John White, Eileen Southgate, Nichol Thomson und Sydney Brenner auf Grundlage elektronenmikroskopischer Schnittbilder die Verschaltung seiner 302 Nervenzellen. Es war der erste nahezu vollständige Schaltplan eines tierischen Nervensystems. 1998 folgte ein weiterer Meilenstein: C. elegans war das erste vielzellige Tier, dessen Erbgut vollständig sequenziert wurde, mit rund 100 Millionen Basenpaaren. Beim viel größeren Gehirn der Säugetiere blieb die Übersicht schwieriger."
-    },
-    {
-     "title": "Gehirne in Regenbogenfarben",
-     "text": "Roger Tsien veränderte GFP so, dass Varianten in anderen Farben entstanden, etwa in Blau, Cyan und Gelb, und klärte auf, wie das Chromophor entsteht. 2008 erhielten Shimomura, Chalfie und Tsien den Nobelpreis für Chemie für Entdeckung und Weiterentwicklung von GFP. Mit solchen Farbvarianten stellten Jean Livet, Jeff Lichtman, Joshua Sanes und Kollegen 2007 in Nature die Methode „Brainbow“ vor: Nervenzellen im Mäusegehirn leuchten darin in vielen unterschiedlichen Farbtönen und lassen sich einzeln unterscheiden."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Nobelpreis für Chemie 2008 – Pressemitteilung",
-     "url": "https://www.nobelprize.org/prizes/chemistry/2008/press-release/"
-    },
-    {
-     "title": "Nobelpreis für Physiologie oder Medizin 2002 – Pressemitteilung",
-     "url": "https://www.nobelprize.org/prizes/medicine/2002/press-release/"
-    },
-    {
-     "title": "Shimomura, Johnson, Saiga: Extraction, purification and properties of aequorin, J. Cell. Comp. Physiol. 59 (1962)",
-     "url": ""
-    },
-    {
-     "title": "Prasher et al.: Primary structure of the Aequorea victoria green-fluorescent protein, Gene 111 (1992)",
-     "url": ""
-    },
-    {
-     "title": "Chalfie et al.: Green fluorescent protein as a marker for gene expression, Science 263 (1994)",
-     "url": ""
-    },
-    {
-     "title": "Brenner: The genetics of Caenorhabditis elegans, Genetics 77 (1974)",
-     "url": ""
-    },
-    {
-     "title": "White et al.: The structure of the nervous system of the nematode Caenorhabditis elegans, Phil. Trans. R. Soc. Lond. B 314 (1986)",
-     "url": ""
-    },
-    {
-     "title": "C. elegans Sequencing Consortium: Genome sequence of the nematode C. elegans, Science 282 (1998)",
-     "url": ""
-    },
-    {
-     "title": "Livet et al.: Transgenic strategies for combinatorial expression of fluorescent proteins in the nervous system, Nature 450 (2007)",
-     "url": ""
-    }
-   ]
-  },
-  "2026-11-26": {
-   "topic": "astro",
-   "tag": "Deep Space Walk",
-   "illu": "pulsar",
-   "accent": "#f2b33d",
-   "title": "Das Teilchen der Sonnengöttin",
-   "body": [
-    "Am 27. Mai 2021 meldeten 23 Detektoren in der Wüste von Utah fast gleichzeitig einen Treffer. Ausgelöst hatte ihn ein einzelnes Teilchen aus dem All, so energiereich, dass es zu den stärksten je gemessenen gehört. Die Forschenden nannten es Amaterasu, nach der Sonnengöttin der japanischen Mythologie. Woher es kam, ist bis heute offen, und genau das macht den Fund so reizvoll.",
-    "## Ein Regen aus einem einzigen Tropfen",
-    "Die Erde wird ständig von kosmischer Strahlung getroffen, vor allem von Protonen und Atomkernen, die mit hoher Geschwindigkeit durch das All fliegen. Den Boden erreichen die energiereichsten von ihnen nie direkt. Trifft ein solches Teilchen hoch in der Atmosphäre auf einen Atomkern der Luft, zerbricht es in eine Kaskade neuer Teilchen, die wiederum weitere erzeugen. Am Boden kommt ein ausgedehnter Luftschauer an, der sich über Kilometer verteilt. Entdeckt hat solche Schauer der französische Physiker Pierre Auger im Jahr 1938.",
-    "Aus dem Muster, mit dem die Schauerteilchen verschiedene Detektoren am Boden erreichen, lassen sich Richtung und Energie des ursprünglichen Teilchens rekonstruieren. Je weiter ein Schauer ausgreift und je mehr Teilchen er enthält, desto größer war die Energie am Anfang.",
-    "## Ein Netz in der Wüste",
-    "Das Telescope Array in Utah ist für genau diese seltenen Ereignisse gebaut. Auf einer Fläche von rund 700 Quadratkilometern stehen Hunderte Szintillationsdetektoren in einem regelmäßigen Raster mit 1,2 Kilometern Abstand. Sie messen die Teilchen, die ein Luftschauer am Boden hinterlässt.",
-    "Für das Ereignis vom Mai 2021 ermittelte die Kollaboration eine Energie von etwa 2,4 × 10²⁰ Elektronenvolt. Umgerechnet sind das rund 40 Joule – eine Energiemenge, wie sie im Alltag ein geworfener Ball tragen kann, hier jedoch konzentriert in einem einzigen subatomaren Teilchen. Ein Proton im Large Hadron Collider am CERN erreicht weniger als ein Zehnmillionstel davon. Veröffentlicht wurde die Messung im November 2023 in der Fachzeitschrift Science; den Namen Amaterasu schlug der Physiker Toshihiro Fujii von der Osaka Metropolitan University vor.",
-    "## Der Vorgänger von 1991",
-    "Amaterasu hat einen berühmten Vorläufer. Im Oktober 1991 registrierte das Fly's-Eye-Experiment, ebenfalls in Utah, ein Teilchen mit rund 3,2 × 10²⁰ Elektronenvolt. Es erhielt den Spitznamen „Oh-My-God-Teilchen“ und ist bis heute das energiereichste, das je gemessen wurde. Dass in drei Jahrzehnten nur eine Handvoll vergleichbarer Ereignisse auftauchte, zeigt, wie selten solche Teilchen sind. Um sie überhaupt zu fangen, braucht es riesige Flächen und viel Geduld.",
-    "## Eine Grenze, die das Universum setzt",
-    "Teilchen dieser Energie können nicht beliebig weit reisen. Das Universum ist erfüllt von der kosmischen Hintergrundstrahlung, dem Nachglühen des Urknalls. Ein extrem schnelles Proton stößt mit diesen Photonen zusammen und verliert dabei nach und nach Energie. Diesen Effekt sagten Kenneth Greisen sowie Georgi Sazepin und Wadim Kusmin 1966 unabhängig voneinander voraus; er heißt nach ihren Initialen GZK-Grenze. Die Folge: Ein Teilchen mit der Energie von Amaterasu muss aus kosmischer Sicht aus der Nachbarschaft stammen, aus einer Entfernung von höchstens einigen hundert Millionen Lichtjahren.",
-    "Damit sollte sich die Quelle eigentlich finden lassen. Die Rückverfolgung der Flugrichtung führte jedoch in die sogenannte Lokale Leere, eine Region am Rand der Milchstraßennachbarschaft, in der sich auffallend wenige Galaxien befinden. Ein naheliegender Kandidat, etwa eine aktive Galaxie mit einem gewaltigen Schwarzen Loch, war dort nicht zu erkennen.",
-    "## Mögliche Erklärungen",
-    "Die Forschenden diskutieren mehrere Möglichkeiten. Geladene Teilchen werden auf ihrem Weg von Magnetfeldern abgelenkt, sowohl in der Milchstraße als auch zwischen den Galaxien. Sind diese Felder stärker als angenommen, oder war Amaterasu kein einzelnes Proton, sondern ein schwerer Atomkern, dann wäre die Ablenkung größer, und die tatsächliche Quelle läge in einer anderen Richtung. Ebenso denkbar ist, dass die Modelle der Magnetfelder noch zu grob sind. Die Kollaboration erwähnt auch, dass sich hinter solchen Ereignissen bislang unbekannte Physik verbergen könnte – eine Möglichkeit, die erst dann ernsthaft in Betracht kommt, wenn die gewöhnlichen Erklärungen ausgeschöpft sind.",
-    "Um mehr Ereignisse zu sammeln, wird das Telescope Array erweitert, mit dem Ziel, die Fläche etwa zu vervierfachen. Auf der Südhalbkugel arbeitet das Pierre-Auger-Observatorium in Argentinien auf rund 3000 Quadratkilometern. Seine Daten zeigten 2017, dass kosmische Strahlung oberhalb von etwa 8 × 10¹⁸ Elektronenvolt ungleichmäßig über den Himmel verteilt ist und überwiegend von außerhalb der Milchstraße stammt.",
-    "Amaterasu bleibt vorerst ein Einzelstück: ein Bote, dessen Absender noch unbekannt ist. Mit jedem weiteren Treffer in den Detektorfeldern wächst die Chance, die Herkunft dieser Teilchen zu klären."
-   ],
-   "source": "Telescope Array Collaboration, „An extremely energetic cosmic ray observed by a surface detector array“, Science 382 (2023); Bird et al., Astrophysical Journal 441 (1995); Pierre Auger Collaboration, Science 357 (2017); Greisen, Physical Review Letters 16 (1966); Zatsepin & Kuzmin, JETP Letters 4 (1966)",
-   "sources": [
-    {
-     "title": "Telescope Array Collaboration: An extremely energetic cosmic ray observed by a surface detector array, Science 382, 2023",
-     "url": "https://doi.org/10.1126/science.abo5095"
-    },
-    {
-     "title": "Pierre Auger Collaboration: Observation of a large-scale anisotropy in the arrival directions of cosmic rays above 8×10^18 eV, Science 357, 2017",
-     "url": "https://doi.org/10.1126/science.aan4338"
-    },
-    {
-     "title": "Bird et al.: Detection of a cosmic ray with measured energy well beyond the expected spectral cutoff due to cosmic microwave radiation, Astrophysical Journal 441, 1995",
-     "url": ""
-    },
-    {
-     "title": "Greisen: End to the Cosmic-Ray Spectrum?, Physical Review Letters 16, 1966",
-     "url": ""
-    }
-   ]
-  },
-  "2026-11-27": {
-   "topic": "plant",
-   "illu": "roots",
-   "accent": "#e46aa0",
-   "name": "Echter Eibisch",
-   "latin": "Althaea officinalis",
-   "effect": "Die Wurzel wird traditionell zur Linderung von Reizungen im Mund- und Rachenraum und damit verbundenem trockenem Reizhusten angewendet.",
-   "text": "Der Echte Eibisch gehört zur Familie der Malvengewächse und wächst bevorzugt auf feuchten, oft salzhaltigen Böden. Arzneilich genutzt wird vor allem die Wurzel, deren Schleimstoffe traditionell als Kaltauszug zubereitet werden. Der englische Name „marshmallow“ geht auf die Pflanze zurück. Wichtig: Der Schleim kann die Aufnahme anderer Arzneimittel verzögern, daher mit zeitlichem Abstand einnehmen. In Schwangerschaft und Stillzeit wird die Anwendung mangels ausreichender Daten nicht empfohlen.",
-   "sources": [
-    {
-     "title": "EMA/HMPC: Community herbal monograph on Althaea officinalis L., radix",
-     "url": "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix"
-    },
-    {
-     "title": "Wichtl: Teedrogen und Phytopharmaka, Wissenschaftliche Verlagsgesellschaft",
-     "url": ""
-    }
-   ]
-  },
-  "2026-11-28": {
-   "topic": "sa",
-   "word": "Kairos",
-   "kind": "Substantiv",
-   "meaning": "Kairos bezeichnet den günstigen, entscheidenden Augenblick, der für eine Handlung genutzt werden will, bevor er vorübergeht.",
-   "origin": "Das Wort stammt aus dem Altgriechischen (καιρός, „rechter Zeitpunkt, günstige Gelegenheit“).",
-   "sources": [
-    {
-     "title": "Wikipedia: Kairos",
-     "url": "https://de.wikipedia.org/wiki/Kairos"
-    },
-    {
-     "title": "Duden online: Kairos",
-     "url": ""
-    },
-    {
-     "title": "Poseidippos, Epigramm auf die Kairos-Statue des Lysippos (Anthologia Graeca 16,275)",
-     "url": ""
-    }
-   ]
-  },
-  "2026-11-29": {
-   "topic": "so",
-   "text": "Ich selbst vermute, dass das Universum nicht nur seltsamer ist, als wir annehmen, sondern seltsamer, als wir annehmen können.",
-   "author": "J. B. S. Haldane",
-   "when": "1927 · Essay „Possible Worlds“ in „Possible Worlds and Other Essays“ (Übersetzung aus dem Englischen)",
-   "sources": [
-    {
-     "title": "J. B. S. Haldane: Possible Worlds and Other Essays, London: Chatto & Windus, 1927, S. 286",
-     "url": ""
-    },
-    {
-     "title": "Wikiquote: J. B. S. Haldane",
-     "url": "https://en.wikiquote.org/wiki/J._B._S._Haldane"
-    }
-   ]
-  },
   "2026-11-30": {
    "topic": "quote",
    "tag": "Philosophie",
@@ -363,6 +153,246 @@
     {
      "title": "Gero von Wilpert: Sachwörterbuch der Literatur, Kröner Verlag, Stuttgart (8. Auflage 2001)",
      "url": ""
+    }
+   ]
+  },
+  "2026-12-07": {
+   "topic": "quote",
+   "tag": "Literatur",
+   "illu": "window",
+   "accent": "#a678f0",
+   "headline": "Die Fragen liebhaben",
+   "text": "… Geduld zu haben gegen alles Ungelöste in Ihrem Herzen und zu versuchen, die Fragen selbst liebzuhaben wie verschlossene Stuben und wie Bücher, die in einer sehr fremden Sprache geschrieben sind. … Leben Sie jetzt die Fragen.",
+   "author": "Rainer Maria Rilke",
+   "role": "Österreichischer Dichter (1875–1926)",
+   "when": "1903 · Brief an Franz Xaver Kappus, veröffentlicht in „Briefe an einen jungen Dichter“ (1929)",
+   "sources": [
+    {
+     "title": "Rainer Maria Rilke: Briefe an einen jungen Dichter. Insel Verlag, Leipzig 1929",
+     "url": ""
+    }
+   ]
+  },
+  "2026-12-08": {
+   "topic": "paleo",
+   "tag": "Dino-Dienstag",
+   "illu": "mammoth",
+   "accent": "#3fb6e0",
+   "title": "Die letzten Mammuts von der Wrangelinsel",
+   "body": [
+    "Als auf dem Festland längst keine Wollhaarmammuts mehr lebten, zog auf einer abgelegenen Insel im Nordpolarmeer noch eine kleine Herde umher. Die Tiere der Wrangelinsel überlebten ihre Artgenossen um mehrere Jahrtausende. Ihre Geschichte erzählt viel darüber, wie Arten verschwinden und wie zäh kleine Populationen sein können.",
+    "## Eine Insel am Rand der Welt",
+    "Die Wrangelinsel liegt nördlich von Tschukotka im äußersten Nordosten Russlands, zwischen Ostsibirischer See und Tschuktschensee. Heute ist sie ein Naturschutzgebiet, das seit 2004 zum UNESCO-Welterbe gehört, bekannt unter anderem für Eisbären und Walrosse. Während der letzten Eiszeit lag der Meeresspiegel deutlich tiefer, und das Gebiet war Teil einer weiten Landfläche, die Sibirien mit Nordamerika verband. Mit dem Abschmelzen der großen Eismassen stieg das Meer, und vor etwa 10.000 Jahren wurde das Gebiet der heutigen Insel vom Festland abgeschnitten. Einige Mammuts befanden sich zu diesem Zeitpunkt offenbar dort – und blieben. Ein Rückweg war von nun an versperrt, ebenso wie der Zuzug neuer Tiere vom Festland.",
+    "## Eine überraschende Datierung",
+    "Anfang der 1990er-Jahre veröffentlichte ein Team um den russischen Forscher Sergey Vartanyan in der Fachzeitschrift Nature Radiokarbondaten von Mammutzähnen und -knochen der Wrangelinsel. Das Ergebnis war verblüffend: Manche Funde waren nur rund 4000 Jahre alt. Damit lebten dort noch Mammuts, als in Ägypten die großen Pyramiden von Gizeh bereits standen. Auf dem eurasischen Festland war das Wollhaarmammut zu dieser Zeit seit Jahrtausenden verschwunden. Die Wrangelinsel war nicht der einzige späte Zufluchtsort: Auf der Sankt-Paul-Insel in der Beringsee überlebte eine Inselpopulation bis vor etwa 5600 Jahren. Eine 2016 in den Proceedings of the National Academy of Sciences erschienene Studie um Russell Graham stützte sich dafür unter anderem auf Sedimentbohrkerne aus einem See der Insel, in denen sich Mammut-DNA und Sporen von Pilzen fanden, die auf Dung wachsen. Das Team führt das Ende dieser Population auf schwindende Süßwasservorräte zurück.",
+    "## Was das Erbgut verrät",
+    "Seit sich alte DNA aus Knochen und Zähnen gewinnen lässt, können Forschende in die Erbanlagen dieser Tiere schauen. Rebekah Rogers und Montgomery Slatkin berichteten 2017 in PLOS Genetics, dass das Genom eines Mammuts von der Wrangelinsel auffällig viele schädliche Mutationen trug, etwa funktionslos gewordene Gene. Sie deuteten dies als Folge der geringen Populationsgröße, in der sich nachteilige Erbanlagen leichter anreichern. In kleinen Gruppen entscheidet oft der Zufall darüber, welche Erbanlagen an die nächste Generation weitergegeben werden, und die natürliche Auslese kann nachteilige Varianten weniger wirksam aussortieren. Diese Arbeit machte die Inselmammuts zu einem viel zitierten Beispiel für die genetischen Risiken kleiner Bestände.",
+    "## Von wenigen Gründertieren zu einer stabilen Herde",
+    "Ein genaueres Bild lieferte 2024 eine in der Zeitschrift Cell veröffentlichte Studie um Marianne Dehasque und Love Dalén vom Centre for Palaeogenetics in Stockholm. Das Team analysierte die Genome von 21 Mammuts aus den letzten rund 50.000 Jahren, darunter zahlreiche Tiere von der Wrangelinsel. Der Vergleich über einen so langen Zeitraum erlaubte es, die genetische Entwicklung der Population Schritt für Schritt nachzuzeichnen, statt nur eine Momentaufnahme zu sehen. Nach den Berechnungen ging die Inselpopulation auf höchstens etwa acht Tiere zurück. Innerhalb weniger Jahrhunderte wuchs sie dann auf rund 200 bis 300 Individuen an und blieb etwa 6000 Jahre lang in dieser Größenordnung stabil. Die Inzucht nahm erwartungsgemäß zu. Doch die Daten zeigen auch, dass besonders schwer schädliche Mutationen allmählich aus dem Erbgut verschwanden, weil Tiere mit solchen Anlagen sich seltener fortpflanzten. Leichter schädliche Mutationen sammelten sich dagegen an.",
+    "## Ein offenes Ende",
+    "Warum die letzten Mammuts schließlich verschwanden, ist nicht geklärt. Die Studie von 2024 fand keine Hinweise darauf, dass sich der genetische Zustand der Population kurz vor dem Aussterben noch einmal deutlich verschlechterte. Die Autorinnen und Autoren halten deshalb ein vergleichsweise rasches Ereignis für wahrscheinlich, etwa eine Krankheit, extreme Witterung oder eine Kombination solcher Faktoren, bei der eine kleine, genetisch verarmte Population wenig Spielraum hatte. Für die heutige Naturschutzforschung ist das eine nüchterne Lehre: Eine kleine Population kann sich nach einem Engpass erholen und lange bestehen. Ihre geringe genetische Vielfalt bleibt jedoch ein stilles Risiko, das sich erst zeigt, wenn die Bedingungen sich ändern. Die Mammuts der Wrangelinsel sind damit mehr als eine Kuriosität der Erdgeschichte. Sie sind ein Fallbeispiel, an dem sich ablesen lässt, was Jahrtausende der Isolation im Erbgut einer Art hinterlassen."
+   ],
+   "source": "Vartanyan et al., Nature 1993; Graham et al., PNAS 2016; Rogers & Slatkin, PLOS Genetics 2017; Dehasque et al., Cell 2024",
+   "sources": [
+    {
+     "title": "Vartanyan, Garutt & Sher: Holocene dwarf mammoths from Wrangel Island in the Siberian Arctic. Nature 362 (1993)",
+     "url": ""
+    },
+    {
+     "title": "Graham et al.: Timing and causes of mid-Holocene mammoth extinction on St. Paul Island, Alaska. PNAS 113 (2016)",
+     "url": ""
+    },
+    {
+     "title": "Rogers & Slatkin: Excess of genomic defects in a woolly mammoth on Wrangel Island. PLOS Genetics (2017)",
+     "url": ""
+    },
+    {
+     "title": "Dehasque et al.: Temporal dynamics of woolly mammoth genome erosion prior to extinction. Cell (2024)",
+     "url": ""
+    },
+    {
+     "title": "UNESCO World Heritage: Natural System of Wrangel Island Reserve",
+     "url": "https://whc.unesco.org/en/list/1023"
+    }
+   ]
+  },
+  "2026-12-09": {
+   "topic": "fact",
+   "tag": "Faktenkette",
+   "illu": "iceberg",
+   "accent": "#3fb6e0",
+   "headline": "Vom Eisberg zum Tennis auf dem Bildschirm",
+   "text": "Eine Kette, die mit gefrorenem Wasser im Nordatlantik beginnt und mit einem leuchtenden Punkt endet, der über ein Netz springt.",
+   "source": "Encyclopaedia Britannica; Encyclopedia Titanica; Nobelstiftung (nobelprize.org); Brookhaven National Laboratory; US Coast Guard / International Ice Patrol; IMO (SOLAS)",
+   "chain": [
+    {
+     "title": "Was unter der Oberfläche liegt",
+     "text": "Eisberge sind Bruchstücke von Gletschern, also gefrorenes Süßwasser. Eis hat eine Dichte von rund 0,92 Gramm pro Kubikzentimeter, Meerwasser von etwa 1,025. Deshalb ragt nur rund ein Zehntel eines Eisbergs aus dem Wasser, der große Rest bleibt unsichtbar. Im Nordatlantik stammen die meisten Eisberge von den Gletschern Westgrönlands. Mit dem Labradorstrom treiben sie nach Süden, bis in die Schifffahrtsrouten zwischen Europa und Nordamerika."
+    },
+    {
+     "title": "Eine Nacht im April",
+     "text": "Auf einer dieser Routen streifte die Titanic am 14. April 1912 gegen 23:40 Uhr Bordzeit einen Eisberg. Sie befand sich auf ihrer Jungfernfahrt von Southampton nach New York. Rund zwei Stunden und 40 Minuten später, gegen 2:20 Uhr am Morgen des 15. April, sank sie. Von den etwa 2200 Menschen an Bord kamen mehr als 1500 ums Leben. Die Rettungsboote hätten selbst voll besetzt nur für knapp 1200 Menschen gereicht."
+    },
+    {
+     "title": "Notruf aus dem Funkraum",
+     "text": "Die beiden Funker Jack Phillips und Harold Bride waren nicht bei der Reederei White Star Line angestellt, sondern bei der Marconi-Gesellschaft. Phillips funkte das damals gebräuchliche Notsignal CQD und dann auch das neuere SOS, das 1906 auf einer internationalen Funkkonferenz in Berlin vereinbart worden war. Die Carpathia empfing den Ruf, eilte herbei und nahm rund 700 Überlebende aus den Rettungsbooten auf. Phillips selbst überlebte die Nacht nicht."
+    },
+    {
+     "title": "Eis unter Beobachtung",
+     "text": "Die Katastrophe hatte Folgen. Am 20. Januar 1914 wurde in London das erste Internationale Übereinkommen zum Schutz des menschlichen Lebens auf See unterzeichnet, kurz SOLAS. Es verlangte unter anderem Rettungsbootplätze für alle Menschen an Bord und sah eine Eisbeobachtung im Nordatlantik vor. Wegen des Ersten Weltkriegs trat es nie in Kraft, einzelne Regeln wurden aber dennoch umgesetzt. So entstand die Internationale Eispatrouille, die heute die US-Küstenwache betreibt. Gültig ist inzwischen das Übereinkommen SOLAS von 1974, das seither vielfach geändert wurde."
+    },
+    {
+     "title": "Ein geteilter Preis",
+     "text": "Dass Funk auf See Leben retten konnte, ging wesentlich auf Guglielmo Marconi zurück, dessen Gesellschaft die Funker der Titanic gestellt hatte. Marconi hatte in den 1890er-Jahren die drahtlose Telegrafie zur praktischen Anwendung gebracht. 1909 erhielt er dafür den Nobelpreis für Physik, allerdings nicht allein: Er teilte ihn mit dem deutschen Physiker Karl Ferdinand Braun. Gewürdigt wurden beide für ihre Beiträge zur Entwicklung der drahtlosen Telegrafie."
+    },
+    {
+     "title": "Die Röhre aus Straßburg",
+     "text": "Bekannt ist Braun heute vor allem für eine andere Erfindung. 1897 stellte er in Straßburg eine Kathodenstrahlröhre vor: Ein Elektronenstrahl trifft auf einen Leuchtschirm und erzeugt dort einen hellen Fleck, der sich mit einem Magnetfeld ablenken lässt. Im deutschen Sprachraum heißt sie bis heute Braunsche Röhre. Weiterentwickelt steckte das Prinzip jahrzehntelang in Fernsehgeräten und Computermonitoren, bis Flachbildschirme es verdrängten."
+    },
+    {
+     "title": "Kurven auf dem Schirm",
+     "text": "Braun selbst wollte mit seiner Röhre zunächst etwas anderes erreichen: schnell wechselnde elektrische Ströme sichtbar machen. Aus dieser Idee entwickelte sich das Oszilloskop, das den Verlauf einer elektrischen Spannung als leuchtende Linie zeigt. Über Jahrzehnte war die Kathodenstrahlröhre das Herzstück solcher Messgeräte, an denen Generationen von Technikerinnen und Ingenieuren Signale ablasen. Im Jahr 1958 diente ein solches Oszilloskop plötzlich als Bildschirm für ein Spiel."
+    },
+    {
+     "title": "Tennis im Labor",
+     "text": "Im Oktober 1958 lud das Brookhaven National Laboratory auf Long Island zum Besuchertag. Der Physiker William Higinbotham wollte die Ausstellung lebendiger gestalten und baute mit dem Techniker Robert Dvorak „Tennis for Two“: Ein Analogrechner berechnete die Flugbahn eines Balls, ein kleines Oszilloskop zeigte den Tennisplatz von der Seite. Zwei Personen schlugen den Ball mit Drehknopf und Taste über das Netz. Das Gerät gilt als eines der frühesten Videospiele."
+    },
+    {
+     "title": "Vom Atom zum Ballspiel",
+     "text": "Higinbotham kam aus ganz anderer Arbeit. Im Zweiten Weltkrieg hatte er in Los Alamos die Elektronikgruppe des Manhattan-Projekts geleitet, das die ersten Atombomben entwickelte. Nach dem Krieg setzte er sich für Rüstungskontrolle ein und wurde erster Vorsitzender der Federation of American Scientists. Ein Patent auf sein Spiel meldete er nie an. So führt eine Linie vom Eis im Nordatlantik über einen Notruf bis zu einem Lichtpunkt, der über ein Netz springt."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nobelpreis für Physik 1909 – Guglielmo Marconi und Karl Ferdinand Braun (Nobelstiftung)",
+     "url": "https://www.nobelprize.org/prizes/physics/1909/summary/"
+    },
+    {
+     "title": "The First Video Game? (Brookhaven National Laboratory)",
+     "url": "https://www.bnl.gov/about/history/firstvideo.php"
+    },
+    {
+     "title": "Encyclopaedia Britannica: Titanic; Iceberg; Karl Ferdinand Braun; Cathode-ray tube",
+     "url": ""
+    },
+    {
+     "title": "Encyclopedia Titanica (Zeitablauf des Untergangs)",
+     "url": ""
+    },
+    {
+     "title": "International Ice Patrol (US Coast Guard)",
+     "url": ""
+    },
+    {
+     "title": "International Convention for the Safety of Life at Sea (SOLAS), 1974 (IMO)",
+     "url": ""
+    }
+   ]
+  },
+  "2026-12-10": {
+   "topic": "astro",
+   "tag": "Deep Space Walk",
+   "illu": "station",
+   "accent": "#f2b33d",
+   "title": "Die Sonde, die die Sonne berührt",
+   "body": [
+    "Am Heiligabend 2024 war eine kleine Raumsonde auf sich allein gestellt. Während auf der Erde die Feiertage begannen, raste die Parker Solar Probe in rund 6,1 Millionen Kilometern Abstand an der Sonnenoberfläche vorbei, mit etwa 692.000 Kilometern pro Stunde. Kein menschengemachtes Objekt war je schneller, keines kam unserem Stern näher. Funkkontakt gab es während des Vorbeiflugs nicht. Erst am 26. Dezember (US-Ostküstenzeit) traf ein Signal ein: Die Sonde hatte den Vorbeiflug überstanden.",
+    "## Eine Idee, die beinahe abgelehnt wurde",
+    "Die Geschichte der Sonde beginnt Jahrzehnte früher mit einem jungen Physiker in Chicago. Eugene Parker sagte 1958 im Astrophysical Journal voraus, dass die Sonne ständig einen Strom geladener Teilchen ins All schleudert, der sich mit Überschallgeschwindigkeit ausbreitet. Er nannte ihn Sonnenwind. Die Gutachter hielten das für abwegig. Dass der Aufsatz trotzdem erschien, lag an Subrahmanyan Chandrasekhar, damals Herausgeber der Zeitschrift, der die Arbeit trotz der ablehnenden Gutachten annahm. Wenige Jahre später maß die Venussonde Mariner 2 den Sonnenwind tatsächlich. 2017 benannte die NASA ihre geplante Sonnenmission nach Parker. Zum ersten Mal trug eine NASA-Sonde den Namen eines lebenden Menschen. Parker verfolgte im August 2018 den Start in Cape Canaveral. Er starb 2022 im Alter von 94 Jahren.",
+    "## Hitzeschild und Umwege über die Venus",
+    "Zur Sonne zu fliegen ist schwieriger, als es klingt. Die Erde bewegt sich mit hoher Geschwindigkeit um die Sonne, und diesen Schwung muss eine Sonde größtenteils abbauen, um nach innen zu fallen. Parker nutzte dafür sieben Vorbeiflüge an der Venus, den letzten im November 2024. Jeder dieser Vorbeiflüge brachte die Umlaufbahn näher an die Sonne heran. Seitdem umrundet die Sonde unseren Stern in rund 88 Tagen. Geschützt wird sie von einem Hitzeschild aus Kohlenstoffverbundwerkstoff, gut elf Zentimeter dick. Auf seiner Vorderseite können Temperaturen von rund 1.400 Grad Celsius herrschen, während die Instrumente in seinem Schatten bei annähernd Zimmertemperatur arbeiten. Weil Signale von der Erde Minuten brauchen, steuert sich die Sonde in kritischen Momenten selbst und richtet den Schild eigenständig aus.",
+    "## Der Moment, in dem die Sonde die Sonne berührte",
+    "Die Sonne hat keine feste Oberfläche. Ihre äußere Atmosphäre, die Korona, geht allmählich in den Sonnenwind über. Als Grenze dient die sogenannte Alfvén-Fläche: Innerhalb von ihr sind Magnetfelder so stark, dass sie das Plasma noch an die Sonne binden. Außerhalb reißt sich der Wind los. Am 28. April 2021 tauchte Parker erstmals unter diese Grenze, in etwa 18,8 Sonnenradien Abstand vom Sonnenmittelpunkt. Ein Team um Justin Kasper beschrieb die Messungen 2021 in den Physical Review Letters. Die NASA sprach davon, dass eine Raumsonde damit erstmals die Sonne „berührt“ habe. Das Bild ist poetisch, aber es trifft einen physikalischen Kern: Die Sonde befand sich in magnetisch dominiertem Koronaplasma.",
+    "## Rätselhafte Haken im Magnetfeld",
+    "Schon bei den ersten Vorbeiflügen stieß die Sonde auf etwas Unerwartetes. Das Magnetfeld im Sonnenwind kehrte sich immer wieder abrupt um und schwang dann zurück, als hätte jemand eine Schlaufe in eine Linie gelegt. Die Forschenden nannten diese Strukturen „Switchbacks“, nach den Serpentinen auf Bergpfaden. Beschrieben wurden sie 2019 in zwei Arbeiten in Nature, eine unter Leitung von Stuart Bale, die andere unter Leitung von Justin Kasper. Woher die Haken stammen, ist noch nicht abschließend geklärt. Eine Arbeit von Bale und Kollegen in Nature 2023 deutet darauf hin, dass der schnelle Sonnenwind aus koronalen Löchern durch magnetische Umverbindung nahe der Sonnenoberfläche angetrieben wird, in einem Muster, das an die großräumige Konvektion der Sonne gekoppelt ist.",
+    "## Warum das alles zählt",
+    "Hinter der Mission stehen zwei alte Fragen. Die erste: Warum ist die Korona mit Temperaturen von über einer Million Grad so viel heißer als die sichtbare Sonnenoberfläche mit rund 5.500 Grad? Die zweite: Wie wird der Sonnenwind so stark beschleunigt? Antworten darauf sind mehr als Grundlagenforschung. Der Sonnenwind und Sonnenstürme prägen das Weltraumwetter, das Satelliten, Funkverbindungen und Stromnetze beeinträchtigen kann. Nach dem Rekordvorbeiflug vom Dezember 2024 folgten weitere ebenso nahe Passagen im März und Juni 2025. Im Juli 2025 veröffentlichte die NASA Aufnahmen der Kamera WISPR aus nächster Nähe, auf denen Strukturen im Sonnenwind zu sehen sind. Fast siebzig Jahre nachdem Eugene Parker den Sonnenwind gegen den Widerstand seiner Gutachter beschrieb, fliegt nun eine Sonde mit seinem Namen mitten hindurch."
+   ],
+   "source": "Parker, ApJ 128, 664 (1958); Bale et al., Nature 576, 237 (2019); Kasper et al., Nature 576, 228 (2019); Kasper et al., Phys. Rev. Lett. 127, 255101 (2021); Bale et al., Nature 618, 252 (2023)",
+   "sources": [
+    {
+     "title": "NASA: Parker Solar Probe mission page",
+     "url": "https://science.nasa.gov/mission/parker-solar-probe/"
+    },
+    {
+     "title": "Parker, E. N. (1958): Dynamics of the Interplanetary Gas and Magnetic Fields, ApJ 128, 664",
+     "url": ""
+    },
+    {
+     "title": "Kasper et al. (2021): Parker Solar Probe Enters the Magnetically Dominated Solar Corona, PRL 127, 255101",
+     "url": ""
+    },
+    {
+     "title": "Bale et al. (2019): Highly structured slow solar wind emerging from an equatorial coronal hole, Nature 576, 237",
+     "url": ""
+    },
+    {
+     "title": "Kasper et al. (2019): Alfvénic velocity spikes and rotational flows in the near-Sun solar wind, Nature 576, 228",
+     "url": ""
+    },
+    {
+     "title": "Bale et al. (2023): Interchange reconnection as the source of the fast solar wind within coronal holes, Nature 618, 252",
+     "url": ""
+    }
+   ]
+  },
+  "2026-12-11": {
+   "topic": "plant",
+   "illu": "leaf",
+   "accent": "#c98a4b",
+   "name": "Anis",
+   "latin": "Pimpinella anisum",
+   "effect": "Anisfrüchte werden traditionell bei leichten krampfartigen Magen-Darm-Beschwerden mit Blähungen sowie als schleimlösendes Mittel bei Husten im Rahmen einer Erkältung angewendet.",
+   "text": "Der Anis ist ein Doldenblütler aus dem östlichen Mittelmeerraum. Sein Aroma, das etwa die Springerle prägt, verdanken die Früchte vor allem dem trans-Anethol im ätherischen Öl. Mit dem Sternanis ist er trotz ähnlichen Duftes nicht verwandt. Wer auf Doldenblütler wie Sellerie, Fenchel oder Koriander oder auf Anethol überempfindlich reagiert, sollte Anis meiden. In Schwangerschaft und Stillzeit wird die arzneiliche Anwendung nicht empfohlen.",
+   "sources": [
+    {
+     "title": "European Medicines Agency (HMPC): Anisi fructus – pflanzliche Monographie zu Pimpinella anisum L., fructus",
+     "url": "https://www.ema.europa.eu/en/medicines/herbal/anisi-fructus"
+    },
+    {
+     "title": "Blaschek, W. (Hrsg.): Wichtl – Teedrogen und Phytopharmaka, 6. Auflage, Wissenschaftliche Verlagsgesellschaft Stuttgart, 2016",
+     "url": ""
+    },
+    {
+     "title": "Wikipedia: Springerle",
+     "url": "https://de.wikipedia.org/wiki/Springerle"
+    }
+   ]
+  },
+  "2026-12-12": {
+   "topic": "sa",
+   "word": "Weltschmerz",
+   "kind": "Substantiv",
+   "meaning": "Weltschmerz bezeichnet eine tiefe, oft schwermütige Traurigkeit über die Unzulänglichkeit der Welt und des eigenen Daseins in ihr.",
+   "origin": "Das Wort ist eine deutsche Zusammensetzung aus „Welt“ und „Schmerz“ und ist zuerst bei Jean Paul in seinem postum 1827 erschienenen Werk „Selina“ belegt.",
+   "sources": [
+    {
+     "title": "DWDS – Digitales Wörterbuch der deutschen Sprache: Weltschmerz",
+     "url": "https://www.dwds.de/wb/Weltschmerz"
+    },
+    {
+     "title": "Duden online: Weltschmerz",
+     "url": "https://www.duden.de/rechtschreibung/Weltschmerz"
+    },
+    {
+     "title": "Merriam-Webster Dictionary: weltschmerz",
+     "url": "https://www.merriam-webster.com/dictionary/weltschmerz"
+    }
+   ]
+  },
+  "2026-12-13": {
+   "topic": "so",
+   "text": "Der Strom des Wissens bewegt sich auf eine nicht-mechanische Wirklichkeit zu; das Universum beginnt mehr wie ein großer Gedanke auszusehen als wie eine große Maschine.",
+   "author": "James Jeans, britischer Physiker, Astronom und Mathematiker (1877–1946)",
+   "when": "1930 · The Mysterious Universe (deutsche Übersetzung nicht amtlich)",
+   "sources": [
+    {
+     "title": "James Jeans: The Mysterious Universe. Cambridge University Press, 1930",
+     "url": ""
+    },
+    {
+     "title": "Wikipedia: James Jeans",
+     "url": "https://en.wikipedia.org/wiki/James_Jeans"
     }
    ]
   }
