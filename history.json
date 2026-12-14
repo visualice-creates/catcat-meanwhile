@@ -784,5 +784,47 @@
   "key": "so:james jeans britischer physiker astronom und mathematiker 1877 1946",
   "date": "2026-12-13",
   "label": "james jeans britischer physiker astronom und mathematiker 1877 1946"
+ },
+ {
+  "topic": "quote",
+  "key": "quote:erich kästner",
+  "date": "2026-12-21",
+  "label": "erich kästner"
+ },
+ {
+  "topic": "paleo",
+  "key": "paleo:trilobiten augen aus stein",
+  "date": "2026-12-22",
+  "label": "trilobiten augen aus stein"
+ },
+ {
+  "topic": "fact",
+  "key": "fact:von der römischen kuppel zum regenwurm",
+  "date": "2026-12-23",
+  "label": "von der römischen kuppel zum regenwurm"
+ },
+ {
+  "topic": "astro",
+  "key": "astro:ein ring wo keiner sein dürfte",
+  "date": "2026-12-24",
+  "label": "ein ring wo keiner sein dürfte"
+ },
+ {
+  "topic": "plant",
+  "key": "plant:cinnamomum verum",
+  "date": "2026-12-25",
+  "label": "cinnamomum verum"
+ },
+ {
+  "topic": "sa",
+  "key": "sa:hygge",
+  "date": "2026-12-26",
+  "label": "hygge"
+ },
+ {
+  "topic": "so",
+  "key": "so:friedrich nietzsche",
+  "date": "2026-12-27",
+  "label": "friedrich nietzsche"
  }
 ]

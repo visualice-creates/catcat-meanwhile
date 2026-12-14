@@ -1,0 +1,252 @@
+{
+ "week": "2026-12-21",
+ "generated": "2026-12-14T05:41:59+00:00",
+ "model": "claude-opus-5-5",
+ "days": {
+  "2026-12-21": {
+   "topic": "quote",
+   "tag": "Literatur",
+   "illu": "steps",
+   "accent": "#f2b33d",
+   "headline": "Das Gute tun",
+   "text": "Es gibt nichts Gutes, außer: Man tut es.",
+   "author": "Erich Kästner",
+   "role": "Deutscher Schriftsteller und Lyriker (1899–1974), Autor von „Emil und die Detektive“",
+   "when": "Epigramm „Moral“ · in „Kurz und bündig. Epigramme“ (Atrium-Ausgabe, Zürich 1950)",
+   "sources": [
+    {
+     "title": "Erich Kästner: Kurz und bündig. Epigramme. Erweiterte Ausgabe, Atrium Verlag, Zürich 1950 (Erstausgabe der Sammlung: Vereinigung Oltner Bücherfreunde, Olten 1948)",
+     "url": ""
+    },
+    {
+     "title": "Erich Kästner – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Erich_K%C3%A4stner"
+    }
+   ]
+  },
+  "2026-12-22": {
+   "topic": "paleo",
+   "tag": "Dino-Dienstag",
+   "illu": "trilobite",
+   "accent": "#c98a4b",
+   "title": "Trilobiten: Augen aus Stein",
+   "body": [
+    "Lange bevor der erste Dinosaurier über die Erde lief, krabbelten Trilobiten über den Meeresboden. Rund 270 Millionen Jahre lang gehörten sie zu den prägenden Tieren der Ozeane. Sie hinterließen Fossilien, die heute in Sammlungen auf der ganzen Welt liegen, und eine Besonderheit, die bis heute Fachleute für Optik beeindruckt: Augen mit Linsen aus Kalkspat.",
+    "## Drei Längsteile, ein Panzer",
+    "Der Name „Trilobit“ bedeutet „dreilappig“. Gemeint ist nicht die Gliederung von vorn nach hinten in Kopfschild, Rumpf und Schwanzschild, sondern die Teilung der Länge nach: Eine gewölbte Mittelachse wird links und rechts von je einem flacheren Seitenlappen begleitet. Trilobiten waren Gliederfüßer, also entfernte Verwandte heutiger Krebse, Spinnen und Insekten. Ihr Rückenpanzer war mit Kalk verstärkt, was erklärt, warum er so gut versteinerte. Wie andere Gliederfüßer mussten sie sich zum Wachsen häuten. Viele Fundstücke in Museen sind deshalb keine toten Tiere, sondern abgestreifte Hüllen. Ein einzelnes Tier konnte im Laufe seines Lebens also mehrere Fossilien hinterlassen.",
+    "## Eine lange Erfolgsgeschichte",
+    "Die ältesten Trilobiten stammen aus dem frühen Kambrium, vor gut 520 Millionen Jahren. Ihre größte Vielfalt erreichten sie im Kambrium und im Ordovizium. Beschrieben sind heute mehr als 20.000 Arten, von wenigen Millimetern kleinen Formen bis zu Tieren von mehreren Dezimetern Länge. Manche gruben im Schlamm, andere schwammen im offenen Wasser, wieder andere filterten Nahrung oder jagten kleinere Tiere. Viele konnten sich wie eine Assel einrollen und so die empfindliche Unterseite schützen; eingerollte Exemplare sind als Fossilien keine Seltenheit. Weil sich die Formen rasch veränderten und weit verbreitet waren, dienen Trilobiten bis heute als Leitfossilien: Mit ihrer Hilfe lassen sich Gesteinsschichten, vor allem aus dem Kambrium, zeitlich einordnen. Nach mehreren Aussterbewellen, vor allem im späten Devon, blieb nur noch eine Gruppe übrig, die Proetida. Mit dem großen Massenaussterben am Ende des Perm vor rund 252 Millionen Jahren verschwanden auch sie.",
+    "## Linsen aus Kristall",
+    "Das Bemerkenswerteste an Trilobiten sind ihre Augen. Wie Insekten hatten sie Facettenaugen, doch ihre Linsen bestanden aus Calcit, einem Mineral, das man auch als Kalkspat kennt. Calcit hat eine Tücke: Licht wird in ihm normalerweise doppelt gebrochen, ein Bild erscheint verdoppelt. Nur in einer Richtung, entlang der sogenannten optischen Achse des Kristalls, tritt dieser Effekt nicht auf. Bei Trilobiten waren die Kristalle so ausgerichtet, dass das Licht entlang dieser Achse eintrat. Die meisten Arten hatten Augen mit vielen dicht gepackten Linsen unter einer gemeinsamen Hornhaut. Eine Gruppe, die Phacopiden, besaß dagegen auffällig große, deutlich voneinander getrennte Linsen. Der Paläontologe Euan Clarkson und der Physiker Riccardo Levi-Setti zeigten 1975 in der Zeitschrift Nature, dass diese Linsen aus zwei Teilen bestanden. Ihre Form entsprach Konstruktionen, die René Descartes und Christiaan Huygens im 17. Jahrhundert beschrieben hatten, um die sphärische Aberration zu verringern, also die Unschärfe am Rand einer einfachen Linse. Nicht alle Trilobiten konnten sehen: Bei manchen Arten gingen die Augen im Lauf der Evolution wieder verloren.",
+    "## Beine, Fühler, Mund",
+    "Der harte Panzer versteinerte leicht, der weiche Rest fast nie. Beine und Fühler kennt man nur aus wenigen besonderen Fundstellen. Dazu gehören der kanadische Burgess-Schiefer, Beecher’s Trilobite Bed im US-Bundesstaat New York, wo Trilobiten in Pyrit erhalten sind, und der Hunsrückschiefer bei Bundenbach in Rheinland-Pfalz. Diese Funde zeigen, dass unter dem Panzer viele ähnlich gebaute, gegabelte Beine saßen: ein Ast zum Laufen, ein anderer mit fädigen Fortsätzen, der vermutlich der Atmung diente. Vorn trugen die Tiere ein Paar langer Fühler.",
+    "## Ein kambrisches Pompeji",
+    "Eine neuere Entdeckung hat dieses Bild noch einmal geschärft. Im Hohen Atlas in Marokko stieß ein Team um den Geologen Abderrazak El Albani auf Trilobiten, die vor etwa 509 Millionen Jahren in vulkanischer Asche eingeschlossen wurden. Die Asche bedeckte die Tiere offenbar so schnell, dass auch weiche Körperteile dreidimensional als Hohlformen erhalten blieben. Mit Computertomografie rekonstruierten die Forschenden Beine, Fühler und die Mundregion in bisher selten erreichter Genauigkeit. Veröffentlicht wurde die Arbeit 2024 in der Zeitschrift Science. Wegen der Parallele zum Ausbruch des Vesuv beschrieben die Beteiligten die Fundstelle als eine Art Pompeji der Trilobiten. Sie zeigt, wie viel ein einziger Glücksfall der Erhaltung zu einer Tiergruppe beitragen kann, die man seit über zwei Jahrhunderten zu kennen glaubte."
+   ],
+   "source": "Clarkson & Levi-Setti, Nature 1975; El Albani et al., Science 2024; Fortey, „Trilobite! Eyewitness to Evolution“ (2000)",
+   "sources": [
+    {
+     "title": "Clarkson, E. N. K. & Levi-Setti, R. (1975): Trilobite eyes and the optics of Des Cartes and Huygens. Nature 254",
+     "url": ""
+    },
+    {
+     "title": "El Albani, A. et al. (2024): Rapid volcanic ash entombment reveals the 3D anatomy of Cambrian trilobites. Science",
+     "url": ""
+    },
+    {
+     "title": "Fortey, R. (2000): Trilobite! Eyewitness to Evolution",
+     "url": ""
+    }
+   ]
+  },
+  "2026-12-23": {
+   "topic": "fact",
+   "tag": "Faktenkette",
+   "illu": "arch",
+   "accent": "#c98a4b",
+   "headline": "Von der römischen Kuppel zum Regenwurm",
+   "text": "Eine Reise von einem fast 1900 Jahre alten Betondach über einen atmenden Vulkan bis zu Charles Darwins letztem Buch.",
+   "source": "Seymour et al., Science Advances 2023 · Vitruv, De architectura · Lyell, Principles of Geology (1830) · Darwin, Journal of Researches (1839) und The Formation of Vegetable Mould (1881) · FitzRoy, Narrative of the Surveying Voyages, Bd. 2 (1839) · INGV Osservatorio Vesuviano · Encyclopaedia Britannica",
+   "chain": [
+    {
+     "title": "Eine Kuppel ohne Stahl",
+     "text": "Das Pantheon in Rom entstand unter Kaiser Hadrian und wurde in den 120er-Jahren n. Chr. vollendet. Seine Kuppel hat einen Durchmesser von rund 43 Metern und enthält keinerlei Bewehrung, denn Stahl im Beton kannte die Antike nicht. Sie gilt bis heute als größte Kuppel aus unbewehrtem Beton. Die Baumeister verwendeten nach oben hin immer leichtere Zuschläge, im obersten Bereich auch Bimsstein, um das Gewicht zu verringern."
+    },
+    {
+     "title": "Beton, der sich selbst repariert",
+     "text": "Warum römischer Beton so lange hält, untersuchte ein Team um Linda Seymour und Admir Masic vom MIT. In der Fachzeitschrift Science Advances berichteten sie 2023, dass kleine weiße Kalkklumpen im Material eine Rolle spielen. Sie entstanden vermutlich beim Mischen mit gebranntem Kalk. Dringt Wasser in einen Riss, löst sich Calcium aus den Klumpen und kristallisiert als Calciumcarbonat neu. So kann sich der Riss wieder schließen."
+    },
+    {
+     "title": "Staub aus Pozzuoli",
+     "text": "Ein zweiter Bestandteil war vulkanische Asche. Der römische Architekt Vitruv beschrieb in seinem Werk De architectura ein Pulver aus der Gegend von Baiae und des Vesuvs, das Mauerwerk sogar unter Wasser fest werden lässt. Benannt ist dieses Material nach der Hafenstadt Pozzuoli, dem antiken Puteoli: Puzzolane. Der Begriff ist heute ein Fachwort der Baustoffkunde für Stoffe, die zusammen mit Kalk und Wasser erhärten."
+    },
+    {
+     "title": "Ein Boden, der atmet",
+     "text": "Pozzuoli liegt in den Phlegräischen Feldern, einer großen vulkanischen Caldera westlich von Neapel. Der Boden dort hebt und senkt sich über Jahre hinweg, ein Vorgang, den man Bradyseismos nennt. Zwischen 1982 und 1984 stieg das Gelände um fast zwei Meter, tausende Menschen mussten ihre Häuser verlassen. Seit etwa 2005 hebt sich der Boden erneut, begleitet von zahlreichen kleinen Erdbeben, die das Vulkanobservatorium genau überwacht."
+    },
+    {
+     "title": "Löcher in Marmorsäulen",
+     "text": "Mitten in Pozzuoli stehen die Reste einer römischen Markthalle, des Macellum. Im 18. Jahrhundert hielt man sie für einen Serapis-Tempel, weil dort eine Statue dieses Gottes gefunden worden war. Drei hohe Marmorsäulen tragen in mehreren Metern Höhe ein breites Band aus Bohrlöchern. Sie stammen von Steindatteln, Muscheln der Gattung Lithophaga, die nur im Meerwasser leben. Die Säulen müssen also abgesunken, vom Meer überspült und wieder angehoben worden sein."
+    },
+    {
+     "title": "Ein Titelbild für die Geologie",
+     "text": "Diese Säulen wählte der schottische Geologe Charles Lyell als Frontispiz für den ersten Band seiner Principles of Geology, erschienen 1830. Für ihn waren sie ein sichtbarer Beleg dafür, dass sich die Erdoberfläche durch Kräfte verändert, die auch heute noch wirken, langsam und stetig, statt nur durch einmalige Katastrophen. Das Werk wurde zu einem der einflussreichsten Geologiebücher des 19. Jahrhunderts und prägte eine ganze Generation von Naturforschern."
+    },
+    {
+     "title": "Lektüre für die Weltreise",
+     "text": "Einer dieser Naturforscher war der junge Charles Darwin. Als er Ende Dezember 1831 an Bord der HMS Beagle zu einer fast fünfjährigen Reise aufbrach, hatte er den ersten Band von Lyells Principles im Gepäck, ein Geschenk von Kapitän Robert FitzRoy. Den zweiten Band erhielt Darwin unterwegs in Südamerika. Lyells Blick auf die Erde als langsam veränderliches System prägte, wie Darwin auf der Reise Gesteine, Küsten und Landschaften deutete."
+    },
+    {
+     "title": "Ein Beben in Chile",
+     "text": "Am 20. Februar 1835 erlebte Darwin in der Gegend von Valdivia ein schweres Erdbeben, das die Stadt Concepción weitgehend zerstörte. Rund um die Bucht von Concepción hatte sich das Land danach nach Darwins Bericht um zwei bis drei Fuß gehoben. Auf der Insel Santa María maß FitzRoy noch mehr: acht bis über zehn Fuß, etwa zweieinhalb bis drei Meter. Dort hafteten faulige Miesmuscheln zehn Fuß über der Hochwasserlinie an den Felsen. Darwin sah darin eine Bestätigung von Lyells Ideen."
+    },
+    {
+     "title": "Die Kraft der Regenwürmer",
+     "text": "Das letzte Buch, das Darwin veröffentlichte, erschien 1881 und handelte von Regenwürmern: The Formation of Vegetable Mould through the Action of Worms. Darin zeigte er, wie die Tiere Erde fressen, an der Oberfläche ablegen und Gegenstände so nach und nach eingraben. Als Beispiele beschrieb er auch römische Ruinen in England, etwa in Silchester und Wroxeter. Damit schließt sich der Kreis: Auch langsame Kräfte begraben am Ende römisches Mauerwerk."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Seymour, L. M. et al.: Hot mixing: Mechanistic insights into the durability of ancient Roman concrete. Science Advances 9 (2023)",
+     "url": "https://www.science.org/doi/10.1126/sciadv.add1602"
+    },
+    {
+     "title": "Vitruv: De architectura, Buch II",
+     "url": ""
+    },
+    {
+     "title": "Lyell, Charles: Principles of Geology, Band 1 (1830)",
+     "url": ""
+    },
+    {
+     "title": "Darwin, Charles: Journal of Researches (1839)",
+     "url": ""
+    },
+    {
+     "title": "FitzRoy, Robert: Narrative of the Surveying Voyages of His Majesty's Ships Adventure and Beagle, Band 2 (1839)",
+     "url": ""
+    },
+    {
+     "title": "Darwin, Charles: The Formation of Vegetable Mould through the Action of Worms (1881)",
+     "url": ""
+    },
+    {
+     "title": "Encyclopaedia Britannica: Pantheon",
+     "url": "https://www.britannica.com/topic/Pantheon-building-Rome-Italy"
+    },
+    {
+     "title": "Darwin Correspondence Project",
+     "url": "https://www.darwinproject.ac.uk"
+    }
+   ]
+  },
+  "2026-12-24": {
+   "topic": "astro",
+   "tag": "Deep Space Walk",
+   "illu": "ring",
+   "accent": "#a678f0",
+   "title": "Ein Ring, wo keiner sein dürfte",
+   "body": [
+    "Wenn ein Stern für einige Sekunden hinter einem fernen Himmelskörper verschwindet, verrät sein Licht oft mehr, als ein direktes Foto zeigen könnte. Mit genau dieser Methode stieß ein internationales Forschungsteam auf etwas, das nach der gängigen Lehrbuchphysik so nicht vorkommen sollte: einen Ring um den Zwergplaneten Quaoar, weit außerhalb jener Zone, in der Ringe normalerweise bestehen bleiben. Die Arbeit erschien Anfang 2023 in der Fachzeitschrift Nature und hat seither eine lebhafte Diskussion darüber ausgelöst, wie Ringe entstehen und warum manche von ihnen nicht zu Monden zusammenwachsen.",
+    "## Ein ferner Eisbrocken",
+    "Quaoar gehört zu den transneptunischen Objekten, also zu den Himmelskörpern, die die Sonne jenseits der Neptunbahn umkreisen. Entdeckt wurde er 2002 von Chad Trujillo und Michael Brown am Palomar-Observatorium in Kalifornien. Mit einem Durchmesser von rund 1100 Kilometern ist er etwa halb so groß wie Pluto. Er zieht in einer Entfernung von rund 43 Astronomischen Einheiten um die Sonne, also mehr als vierzigmal so weit draußen wie die Erde. Seinen Namen trägt er nach einer Schöpfergestalt der Tongva, der indigenen Bevölkerung der Gegend um das heutige Los Angeles. Begleitet wird er von einem kleinen Mond namens Weywot.",
+    "Aus dieser Entfernung erscheint Quaoar selbst in großen Teleskopen nur als winziger Lichtpunkt. Feine Strukturen in seiner Umgebung lassen sich nicht direkt abbilden. Wer mehr wissen möchte, muss warten, bis der Zwergplanet von der Erde aus gesehen vor einem Hintergrundstern vorbeizieht.",
+    "## Schatten im Sternenlicht",
+    "Bei einer solchen Sternbedeckung wandert der Schatten des Himmelskörpers über die Erdoberfläche. Beobachter, die in diesem Streifen stehen, sehen den Stern kurz verlöschen. Aus dem genauen Zeitpunkt und der Dauer lässt sich die Form des verdeckenden Körpers rekonstruieren. Und wenn der Stern schon vor oder nach der eigentlichen Bedeckung kurz schwächer wird, deutet das auf Material in der Umgebung hin, etwa auf einen Ring.",
+    "Zwischen 2018 und 2021 verfolgten Fachleute und Amateurastronominnen und -astronomen mehrere solcher Ereignisse an Quaoar. Beteiligt waren unter anderem das Weltraumteleskop Cheops der europäischen Raumfahrtagentur ESA und das Gran Telescopio Canarias auf La Palma mit der schnellen Kamera HiPERCAM. Das Team um den brasilianischen Astronomen Bruno Morgado wertete die Daten aus und fand wiederholt kurze Einbrüche im Sternenlicht, die zu einem Ring passen. Auffällig war, dass der Ring nicht überall gleich dicht ist: An manchen Stellen dämpfte er das Licht deutlich, an anderen kaum.",
+    "## Die Roche-Grenze",
+    "Dass der Fund so überraschte, liegt an einem Konzept, das auf den französischen Mathematiker Édouard Roche im 19. Jahrhundert zurückgeht. Jeder Himmelskörper ist von einer Zone umgeben, innerhalb derer seine Gezeitenkräfte verhindern, dass sich lose Teilchen zu einem größeren Körper zusammenballen. Innerhalb dieser Roche-Grenze kann ein Ring daher dauerhaft bestehen. Außerhalb davon sollten sich die Teilchen nach gängigen Modellen in vergleichsweise kurzer Zeit zu einem Mond vereinigen. Die großen Ringe des Saturn halten sich an diese Regel.",
+    "Quaoars Ring tut es nicht. Er umkreist den Zwergplaneten in rund 4100 Kilometern Abstand vom Zentrum, das entspricht etwa 7,4 Quaoar-Radien. Die Roche-Grenze liegt nach der Abschätzung des Teams dagegen bei nur rund 1780 Kilometern. Der Ring befindet sich also mehr als doppelt so weit draußen, wie es für einen stabilen Ring erwartet würde.",
+    "## Mögliche Erklärungen",
+    "Eine eindeutige Antwort gibt es bisher nicht, aber mehrere Hinweise. Die Umlaufzeit der Ringteilchen steht in einem einfachen Zahlenverhältnis zur Rotation Quaoars: Während die Teilchen einmal um den Zwergplaneten laufen, dreht sich Quaoar dreimal um seine Achse. Außerdem liegt der Ring nahe einer 6:1-Resonanz mit dem Mond Weywot. Solche Resonanzen können Material in einer bestimmten Bahn halten und das Zusammenwachsen erschweren.",
+    "Hinzu kommt die Kälte. Laborversuche deuten darauf hin, dass Eisteilchen bei sehr tiefen Temperaturen elastischer zusammenstoßen, also eher voneinander abprallen, als aneinanderzuhaften. In den äußeren Bereichen des Sonnensystems könnte das die Bildung eines Mondes verzögern. Kurz nach der ersten Veröffentlichung beschrieb eine Gruppe um Chrystian Luciano Pereira im Fachjournal Astronomy & Astrophysics sogar einen zweiten, schwächeren Ring in etwa 2500 Kilometern Abstand, ebenfalls außerhalb der Roche-Grenze.",
+    "## Ringe an kleinen Welten",
+    "Quaoar ist nicht der erste kleine Himmelskörper mit Ringen. 2014 berichtete ein Team um Felipe Braga-Ribas in Nature von zwei Ringen um den Kentauren Chariklo, entdeckt ebenfalls bei einer Sternbedeckung. 2017 folgte in derselben Zeitschrift der Nachweis eines Rings um den Zwergplaneten Haumea durch ein Team um José Luis Ortiz. Auch Haumeas Ring liegt nahe einer Resonanz, bei der sich der Zwergplanet dreimal dreht, während die Ringteilchen ihn einmal umrunden.",
+    "Zusammen zeigen diese Funde, dass Ringe im äußeren Sonnensystem kein seltenes Kuriosum sind. Quaoar macht zudem deutlich, dass die Roche-Grenze eher eine Faustregel als ein festes Gesetz ist. Wie lange sein Ring schon besteht und ob er eines Tages doch zu einem Mond wird, lässt sich nur mit weiteren Sternbedeckungen klären. Jede davon liefert einige Sekunden Messzeit, und mit ihnen ein Stück mehr Verständnis einer kalten, fernen Welt."
+   ],
+   "source": "Morgado, B. E. et al., „A dense ring of the trans-Neptunian object Quaoar outside its Roche limit“, Nature 614 (2023); Pereira, C. L. et al., „The two rings of (50000) Quaoar“, Astronomy & Astrophysics 673 (2023); Braga-Ribas, F. et al., Nature 508 (2014); Ortiz, J. L. et al., Nature 550 (2017)",
+   "sources": [
+    {
+     "title": "Morgado et al. (2023): A dense ring of the trans-Neptunian object Quaoar outside its Roche limit. Nature 614, 239–243",
+     "url": ""
+    },
+    {
+     "title": "Pereira et al. (2023): The two rings of (50000) Quaoar. Astronomy & Astrophysics 673, L4",
+     "url": ""
+    },
+    {
+     "title": "Braga-Ribas et al. (2014): A ring system detected around the Centaur (10199) Chariklo. Nature 508, 72–75",
+     "url": ""
+    },
+    {
+     "title": "Ortiz et al. (2017): The size, shape, density and ring of the dwarf planet Haumea from a stellar occultation. Nature 550, 219–223",
+     "url": ""
+    }
+   ]
+  },
+  "2026-12-25": {
+   "topic": "plant",
+   "illu": "leaf",
+   "accent": "#c98a4b",
+   "name": "Zimt (Ceylon-Zimt)",
+   "latin": "Cinnamomum verum",
+   "effect": "Zimtrinde wird traditionell bei leichten krampfartigen Magen-Darm-Beschwerden wie Völlegefühl und Blähungen angewendet.",
+   "text": "Zimt ist die getrocknete Rinde junger Triebe. Der Ceylon-Zimt stammt ursprünglich aus Sri Lanka. Der Ausschuss für pflanzliche Arzneimittel der EU (HMPC) führt Zimtrinde als traditionelles pflanzliches Arzneimittel bei leichten krampfartigen Magen-Darm-Beschwerden. Der günstigere Cassia-Zimt enthält deutlich mehr Cumarin, das in größeren Mengen bei empfindlichen Menschen die Leber schädigen kann. Das Bundesinstitut für Risikobewertung (BfR) rät deshalb zu maßvollem Verzehr. Für Schwangerschaft und Stillzeit fehlen ausreichende Sicherheitsdaten.",
+   "sources": [
+    {
+     "title": "EMA/HMPC: Community herbal monograph on Cinnamomum verum J. S. Presl, cortex (2011)",
+     "url": ""
+    },
+    {
+     "title": "Bundesinstitut für Risikobewertung: Fragen und Antworten zu Cumarin in Zimt und anderen Lebensmitteln",
+     "url": ""
+    }
+   ]
+  },
+  "2026-12-26": {
+   "topic": "sa",
+   "word": "Hygge",
+   "kind": "Substantiv",
+   "meaning": "Eine Stimmung behaglicher Gemütlichkeit und Geborgenheit, oft verbunden mit Kerzenlicht, Wärme und dem Beisammensein mit vertrauten Menschen.",
+   "origin": "Aus dem Dänischen entlehnt, wo das Wort auf eine norwegische, letztlich altnordische Wurzel im Sinn von Wohlbefinden und Zufriedenheit zurückgeführt wird.",
+   "sources": [
+    {
+     "title": "Online Etymology Dictionary: hygge",
+     "url": "https://www.etymonline.com/word/hygge"
+    },
+    {
+     "title": "Collins English Dictionary: Words of the Year 2016",
+     "url": ""
+    },
+    {
+     "title": "Oxford Dictionaries: Word of the Year 2016 – Shortlist",
+     "url": ""
+    }
+   ]
+  },
+  "2026-12-27": {
+   "topic": "so",
+   "text": "In irgend einem abgelegenen Winkel des in zahllosen Sonnensystemen flimmernd ausgegossenen Weltalls gab es einmal ein Gestirn, auf dem kluge Thiere das Erkennen erfanden.",
+   "author": "Friedrich Nietzsche",
+   "when": "1873 · Über Wahrheit und Lüge im außermoralischen Sinne (unveröffentlicht hinterlassen; erstmals 1896 aus dem Nachlass herausgegeben)",
+   "sources": [
+    {
+     "title": "Friedrich Nietzsche: Über Wahrheit und Lüge im außermoralischen Sinne, in: Kritische Studienausgabe (KSA), Bd. 1, S. 875 ff., hg. von G. Colli und M. Montinari",
+     "url": ""
+    },
+    {
+     "title": "Kritische Studienausgabe (KSA), Bd. 14: Kommentar zu den Bänden 1–13, hg. von G. Colli und M. Montinari",
+     "url": ""
+    },
+    {
+     "title": "Nietzsche Source – Digitale Kritische Gesamtausgabe (eKGWB), WL-1",
+     "url": "http://www.nietzschesource.org/#eKGWB/WL-1"
+    },
+    {
+     "title": "Über Wahrheit und Lüge im außermoralischen Sinne – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C3%9Cber_Wahrheit_und_L%C3%BCge_im_au%C3%9Fermoralischen_Sinne"
+    }
+   ]
+  }
+ }
+}

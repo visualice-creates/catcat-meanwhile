@@ -1,398 +1,248 @@
 {
- "generated": "2026-12-06T22:27:13+00:00",
+ "generated": "2026-12-14T05:41:59+00:00",
  "days": {
-  "2026-11-30": {
-   "topic": "quote",
-   "tag": "Philosophie",
-   "illu": "path",
-   "accent": "#c98a4b",
-   "headline": "Die Mühe zählt",
-   "text": "Nicht die Wahrheit, in deren Besitz irgend ein Mensch ist, oder zu sein vermeinet, sondern die aufrichtige Mühe, die er angewandt hat, hinter die Wahrheit zu kommen, macht den Wert des Menschen.",
-   "author": "Gotthold Ephraim Lessing",
-   "role": "Dichter, Kritiker und Denker der deutschen Aufklärung (1729–1781)",
-   "when": "1778 · Eine Duplik",
-   "sources": [
-    {
-     "title": "Gotthold Ephraim Lessing: Eine Duplik, Braunschweig 1778",
-     "url": ""
-    },
-    {
-     "title": "Gotthold Ephraim Lessing – Wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Gotthold_Ephraim_Lessing"
-    }
-   ]
-  },
-  "2026-12-02": {
-   "topic": "fact",
-   "tag": "Faktenkette",
-   "illu": "whale",
-   "accent": "#4f8ef7",
-   "headline": "Vom Pottwal zum Fingerabdruck",
-   "text": "Wie der Kopfinhalt eines Wals zur Lichteinheit wurde und am Ende ein Mordfall in Argentinien aufgeklärt werden konnte.",
-   "source": "Whitehead: Sperm Whales (2003) · Metropolis Gas Act (1860) · BIPM: SI-Broschüre, 9. Aufl. (2019) · Purkyně: Commentatio de examine physiologico organi visus et systematis cutanei (1823) · Galton: Finger Prints (1892) · Cole: Suspect Identities (2001)",
-   "chain": [
-    {
-     "title": "Der Pottwal",
-     "text": "Im massigen Kopf des Pottwals liegt das Spermaceti-Organ, gefüllt mit einer wachsartigen, ölhaltigen Substanz, dem Walrat. Walfänger hielten sie einst für Samenflüssigkeit. Daher stammen der englische Name „sperm whale“ und der Begriff Spermaceti, wörtlich etwa „Samen des Wals“. Welche Aufgaben das Organ genau erfüllt, wird bis heute diskutiert; eine wichtige Rolle spielt es bei der Erzeugung der lauten Klicklaute, mit denen sich die Tiere in der Tiefe orientieren."
-    },
-    {
-     "title": "Kerzen aus Walrat",
-     "text": "Im 18. und 19. Jahrhundert war Walrat ein begehrter Rohstoff. Kerzen daraus galten als besonders hochwertig: Sie brannten hell, gleichmäßig und mit wenig Rauch, und sie blieben auch bei Wärme formstabil. Ein großer Teil des amerikanischen Walfangs, etwa von Häfen wie Nantucket und New Bedford aus, zielte auf Pottwale. Gerade weil Walratkerzen so gleichmäßig brannten, eigneten sie sich für eine Aufgabe, an die zunächst niemand gedacht hatte: als Maßstab."
-    },
-    {
-     "title": "Licht nach Gesetz",
-     "text": "Als London im 19. Jahrhundert mit Gaslicht beleuchtet wurde, musste geregelt werden, wie hell das gelieferte Gas brennen sollte. Der Metropolis Gas Act von 1860 legte dafür eine Bezugsgröße fest: eine Walratkerze, von der sechs Stück ein Pfund wiegen und die 120 Grains pro Stunde verbrennt. Die Leuchtkraft einer Gasflamme wurde in „candles“ angegeben, also als Vielfaches dieser Normkerze. So wurde ein Walprodukt zur Messlatte für Licht."
-    },
-    {
-     "title": "Die Candela",
-     "text": "Kerzen sind als Norm jedoch unzuverlässig, deshalb suchte man nach Besserem. 1948 erhielt die neue internationale Lichteinheit von der Generalkonferenz für Maß und Gewicht den Namen Candela, lateinisch für Kerze. Seit 1979 ist sie über Strahlung definiert: Bezugspunkt ist monochromatisches Licht der Frequenz 540 Billionen Hertz mit einer Strahlstärke von 1/683 Watt pro Steradiant. Die Candela ist heute eine der sieben Basiseinheiten des Internationalen Einheitensystems."
-    },
-    {
-     "title": "Warum ausgerechnet Grün",
-     "text": "Die Frequenz ist nicht zufällig gewählt. 540 Terahertz entsprechen einer Wellenlänge von rund 555 Nanometern, einem gelblichen Grün. In diesem Bereich ist das menschliche Auge bei Tageslicht am empfindlichsten. Die Candela ist damit an die Wahrnehmung gekoppelt: Sie beschreibt, wie hell Licht einem durchschnittlichen menschlichen Auge erscheint, und nicht bloß, wie viel Energie es transportiert. Bei Tag sind dafür vor allem die Zapfen der Netzhaut zuständig."
-    },
-    {
-     "title": "Blau in der Dämmerung",
-     "text": "Bei schwachem Licht ändert sich das. Dann übernehmen die Stäbchen der Netzhaut, deren Empfindlichkeit bei etwa 507 Nanometern am höchsten ist, also weiter im Blaugrünen. Rote Blüten wirken in der Abenddämmerung deshalb früher dunkel als blaue, die noch vergleichsweise hell erscheinen. Dieses Phänomen heißt Purkinje-Effekt. Benannt ist es nach dem böhmischen Physiologen Jan Evangelista Purkyně, der die Beobachtung im frühen 19. Jahrhundert beschrieb."
-    },
-    {
-     "title": "Muster auf der Haut",
-     "text": "Purkyně interessierte sich nicht nur für das Sehen. 1823 legte er an der Universität Breslau eine lateinische Schrift vor, die sich mit dem Auge und mit der Haut befasste. Darin beschrieb er die Linienmuster an den Fingerkuppen und ordnete sie in neun Grundtypen, darunter Bögen, Schleifen und Wirbel. Eine Nutzung zur Identifizierung von Personen schlug er nicht vor. Doch es war eine der ersten systematischen Einteilungen von Fingerabdrücken."
-    },
-    {
-     "title": "Galton und die Linien",
-     "text": "Rund siebzig Jahre später griff der britische Naturforscher Francis Galton, ein Halbcousin von Charles Darwin, das Thema auf. In seinem Buch „Finger Prints“ von 1892 argumentierte er, dass die Muster ein Leben lang unverändert bleiben und sich von Mensch zu Mensch unterscheiden. Seine Einteilung in Bögen, Schleifen und Wirbel wirkt bis heute nach. Fast zur selben Zeit arbeitete in Argentinien ein Polizeibeamter an einem eigenen System."
-    },
-    {
-     "title": "Ein Daumen im Blut",
-     "text": "Dieser Beamte war Juan Vucetich in La Plata. 1892 wurden in der Küstenstadt Necochea zwei Kinder ermordet; ihre Mutter, Francisca Rojas, beschuldigte einen Nachbarn. Ein Ermittler fand einen blutigen Daumenabdruck an einem Türrahmen und verglich ihn nach Vucetichs Methode. Er stammte von Rojas selbst, die daraufhin gestand. Der Fall gilt als einer der ersten, die mithilfe eines Fingerabdrucks aufgeklärt wurden. Am Anfang dieser Kette stand ein Wal."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Hal Whitehead: Sperm Whales. Social Evolution in the Ocean, University of Chicago Press (2003)",
-     "url": ""
-    },
-    {
-     "title": "Metropolis Gas Act 1860 (23 & 24 Vict. c. 125)",
-     "url": ""
-    },
-    {
-     "title": "BIPM: Das Internationale Einheitensystem (SI-Broschüre), 9. Auflage (2019)",
-     "url": "https://www.bipm.org/en/publications/si-brochure"
-    },
-    {
-     "title": "Jan Evangelista Purkyně: Commentatio de examine physiologico organi visus et systematis cutanei, Breslau (1823)",
-     "url": ""
-    },
-    {
-     "title": "Francis Galton: Finger Prints, Macmillan, London (1892)",
-     "url": ""
-    },
-    {
-     "title": "Simon A. Cole: Suspect Identities. A History of Fingerprinting and Criminal Identification, Harvard University Press (2001)",
-     "url": ""
-    }
-   ]
-  },
-  "2026-12-03": {
-   "topic": "astro",
-   "tag": "Deep Space Walk",
-   "illu": "lander",
-   "accent": "#c98a4b",
-   "title": "Salz, Wasser und Bausteine: Was im Staub von Bennu steckt",
-   "body": [
-    "Gut 120 Gramm dunkles Gestein und Staub, eingesammelt auf einem Asteroiden und in einer Kapsel zur Erde gebracht. Mehr ist es nicht. Und doch erzählt diese kleine Probe vom Asteroiden Bennu eine erstaunliche Geschichte: von salzigem Wasser, das vor Milliarden Jahren in einem fernen Gesteinskörper verdunstete, und von Molekülen, die auf der Erde zu den Grundbausteinen des Lebens gehören.",
-    "## Eine Reise von sieben Jahren",
-    "Die NASA-Sonde OSIRIS-REx startete im September 2016. Ihr Ziel war Bennu, ein erdnaher, kohlenstoffreicher Asteroid mit einem Durchmesser von rund 500 Metern. Im Oktober 2020 setzte die Sonde für wenige Sekunden auf der Oberfläche auf, wirbelte mit einem Gasstoß Material auf und fing es ein. Am 24. September 2023 landete die Probenkapsel in der Wüste von Utah.",
-    "Das Ziel der Mission waren mindestens 60 Gramm Material gewesen. Als das Team die Kapsel am Johnson Space Center in Houston vollständig geöffnet und den Inhalt gewogen hatte, kam es auf 121,6 Gramm – etwa das Doppelte. Die Proben werden dort unter Stickstoff aufbewahrt, damit sie möglichst wenig mit der irdischen Luft reagieren.",
-    "## Warum ausgerechnet ein Asteroid",
-    "Kohlenstoffreiche Asteroiden gelten als weitgehend unveränderte Überreste aus der Frühzeit des Sonnensystems. Meteoriten aus solchem Material fallen zwar regelmäßig auf die Erde, doch auf dem Weg durch die Atmosphäre und am Boden verändern sie sich, nehmen Wasser auf und werden von irdischen Stoffen verunreinigt. Eine direkt eingesammelte Probe bietet die Chance, das Material so zu untersuchen, wie es im All vorliegt. Gerade empfindliche Salze und organische Verbindungen lassen sich so mit größerer Sicherheit dem Asteroiden selbst zuordnen.",
-    "## Bausteine des Lebens im Gestein",
-    "Im Januar 2025 erschienen gleich zwei Studien zu den Proben. Ein Team um Daniel Glavin und Jason Dworkin vom Goddard Space Flight Center der NASA berichtete in der Fachzeitschrift Nature Astronomy über die organischen Stoffe im Bennu-Material. Gefunden wurden 14 der 20 Aminosäuren, aus denen Lebewesen auf der Erde ihre Proteine aufbauen. Dazu kamen alle fünf Nukleobasen, die in DNA und RNA die genetische Information tragen: Adenin, Guanin, Cytosin, Thymin und Uracil.",
-    "Auffällig war außerdem ein hoher Gehalt an Ammoniak. Ammoniak kann in chemischen Reaktionen zusammen mit anderen Verbindungen zur Bildung von Aminosäuren beitragen. Wichtig ist dabei die Einordnung: Die Funde sind kein Hinweis auf Leben auf Bennu. Sie zeigen, dass solche Moleküle ohne Lebewesen entstehen können und dass Asteroiden sie im frühen Sonnensystem womöglich weit verbreitet haben – auch auf die junge Erde.",
-    "## Eine ausgetrocknete Salzlake im All",
-    "Die zweite Studie, geleitet von Tim McCoy vom Smithsonian National Museum of Natural History und erschienen in der Zeitschrift Nature, richtete den Blick auf die Minerale. Das Team fand eine Abfolge von Salzen, wie sie entsteht, wenn salzhaltiges Wasser nach und nach verdunstet. Insgesamt identifizierten die Forschenden elf Minerale dieser Art, darunter Kochsalz (Halit) und das Natriumcarbonat Trona.",
-    "Solche Abfolgen kennt man auf der Erde von ausgetrockneten Salzseen. Bennu selbst ist dafür zu klein; die Forschenden gehen davon aus, dass der Asteroid ein Bruchstück eines größeren Mutterkörpers ist. In diesem gab es einst flüssiges Wasser, in dem sich Salze lösten und organische Chemie ablaufen konnte. Einige der gefundenen Salze reagieren leicht mit Feuchtigkeit aus der Luft. In Meteoriten, die auf der Erde lagen, wären sie vermutlich verändert worden – ein Grund, warum die frische Probe so aufschlussreich ist.",
-    "Ein Vergleich drängt sich auf: Auch die japanische Raumsonde Hayabusa2 brachte Material von einem kohlenstoffreichen Asteroiden zurück, von Ryugu. Darin wies ein Team um Yasuhiro Oba 2023 die Nukleobase Uracil nach. Zwei Asteroiden, zwei Missionen, ein ähnliches Bild.",
-    "## Was offen bleibt",
-    "Die große Frage, wie aus solchen Bausteinen tatsächlich Leben entstand, beantworten die Proben nicht. Ein Detail beschäftigt die Fachleute besonders: Viele Aminosäuren kommen in zwei spiegelbildlichen Formen vor, einer links- und einer rechtshändigen. Das Leben auf der Erde nutzt in Proteinen fast ausschließlich die linkshändige Variante. In den Bennu-Proben lagen die beiden Formen nach den Analysen von Glavin und Kollegen ungefähr zu gleichen Teilen vor. Woher die einseitige Vorliebe des irdischen Lebens stammt, bleibt damit eine offene Frage.",
-    "Ein großer Teil des Materials ist bewusst für künftige Generationen zurückgelegt worden, für Messmethoden, die es heute noch nicht gibt. Die Sonde selbst ist längst weitergeflogen: Unter dem neuen Namen OSIRIS-APEX ist sie zum Asteroiden Apophis unterwegs, den sie 2029 erreichen soll. Und Bennu zieht weiter seine Bahn um die Sonne, ein unscheinbarer Brocken, der ein Stück Chemiegeschichte des Sonnensystems in sich trägt."
-   ],
-   "source": "Glavin, Dworkin et al., Nature Astronomy 2025; McCoy et al., Nature 2025; Oba et al., Nature Communications 2023",
-   "sources": [
-    {
-     "title": "Glavin, D. P., Dworkin, J. P. et al. (2025): Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nature Astronomy",
-     "url": ""
-    },
-    {
-     "title": "McCoy, T. J. et al. (2025): An evaporite sequence from ancient brine recorded in Bennu samples. Nature",
-     "url": ""
-    },
-    {
-     "title": "Oba, Y. et al. (2023): Uracil in the carbonaceous asteroid (162173) Ryugu. Nature Communications",
-     "url": ""
-    },
-    {
-     "title": "NASA: OSIRIS-REx Mission",
-     "url": "https://science.nasa.gov/mission/osiris-rex/"
-    }
-   ]
-  },
-  "2026-12-05": {
-   "topic": "sa",
-   "word": "Anagnorisis",
-   "kind": "Substantiv",
-   "meaning": "Der Moment des Wiedererkennens in einer Erzählung oder einem Drama, in dem eine Figur ihre wahre Lage, die Identität eines anderen Menschen oder sich selbst plötzlich erkennt.",
-   "origin": "Aus dem Altgriechischen ἀναγνώρισις (anagnṓrisis, „Wiedererkennung“); als Begriff der Dramentheorie von Aristoteles in seiner „Poetik“ geprägt.",
-   "sources": [
-    {
-     "title": "Aristoteles: Poetik. Griechisch/Deutsch, übersetzt und herausgegeben von Manfred Fuhrmann, Reclam, Stuttgart 1982",
-     "url": ""
-    },
-    {
-     "title": "Gero von Wilpert: Sachwörterbuch der Literatur, Kröner Verlag, Stuttgart (8. Auflage 2001)",
-     "url": ""
-    }
-   ]
-  },
-  "2026-12-07": {
+  "2026-12-21": {
    "topic": "quote",
    "tag": "Literatur",
-   "illu": "window",
-   "accent": "#a678f0",
-   "headline": "Die Fragen liebhaben",
-   "text": "… Geduld zu haben gegen alles Ungelöste in Ihrem Herzen und zu versuchen, die Fragen selbst liebzuhaben wie verschlossene Stuben und wie Bücher, die in einer sehr fremden Sprache geschrieben sind. … Leben Sie jetzt die Fragen.",
-   "author": "Rainer Maria Rilke",
-   "role": "Österreichischer Dichter (1875–1926)",
-   "when": "1903 · Brief an Franz Xaver Kappus, veröffentlicht in „Briefe an einen jungen Dichter“ (1929)",
+   "illu": "steps",
+   "accent": "#f2b33d",
+   "headline": "Das Gute tun",
+   "text": "Es gibt nichts Gutes, außer: Man tut es.",
+   "author": "Erich Kästner",
+   "role": "Deutscher Schriftsteller und Lyriker (1899–1974), Autor von „Emil und die Detektive“",
+   "when": "Epigramm „Moral“ · in „Kurz und bündig. Epigramme“ (Atrium-Ausgabe, Zürich 1950)",
    "sources": [
     {
-     "title": "Rainer Maria Rilke: Briefe an einen jungen Dichter. Insel Verlag, Leipzig 1929",
+     "title": "Erich Kästner: Kurz und bündig. Epigramme. Erweiterte Ausgabe, Atrium Verlag, Zürich 1950 (Erstausgabe der Sammlung: Vereinigung Oltner Bücherfreunde, Olten 1948)",
      "url": ""
+    },
+    {
+     "title": "Erich Kästner – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Erich_K%C3%A4stner"
     }
    ]
   },
-  "2026-12-08": {
+  "2026-12-22": {
    "topic": "paleo",
    "tag": "Dino-Dienstag",
-   "illu": "mammoth",
-   "accent": "#3fb6e0",
-   "title": "Die letzten Mammuts von der Wrangelinsel",
+   "illu": "trilobite",
+   "accent": "#c98a4b",
+   "title": "Trilobiten: Augen aus Stein",
    "body": [
-    "Als auf dem Festland längst keine Wollhaarmammuts mehr lebten, zog auf einer abgelegenen Insel im Nordpolarmeer noch eine kleine Herde umher. Die Tiere der Wrangelinsel überlebten ihre Artgenossen um mehrere Jahrtausende. Ihre Geschichte erzählt viel darüber, wie Arten verschwinden und wie zäh kleine Populationen sein können.",
-    "## Eine Insel am Rand der Welt",
-    "Die Wrangelinsel liegt nördlich von Tschukotka im äußersten Nordosten Russlands, zwischen Ostsibirischer See und Tschuktschensee. Heute ist sie ein Naturschutzgebiet, das seit 2004 zum UNESCO-Welterbe gehört, bekannt unter anderem für Eisbären und Walrosse. Während der letzten Eiszeit lag der Meeresspiegel deutlich tiefer, und das Gebiet war Teil einer weiten Landfläche, die Sibirien mit Nordamerika verband. Mit dem Abschmelzen der großen Eismassen stieg das Meer, und vor etwa 10.000 Jahren wurde das Gebiet der heutigen Insel vom Festland abgeschnitten. Einige Mammuts befanden sich zu diesem Zeitpunkt offenbar dort – und blieben. Ein Rückweg war von nun an versperrt, ebenso wie der Zuzug neuer Tiere vom Festland.",
-    "## Eine überraschende Datierung",
-    "Anfang der 1990er-Jahre veröffentlichte ein Team um den russischen Forscher Sergey Vartanyan in der Fachzeitschrift Nature Radiokarbondaten von Mammutzähnen und -knochen der Wrangelinsel. Das Ergebnis war verblüffend: Manche Funde waren nur rund 4000 Jahre alt. Damit lebten dort noch Mammuts, als in Ägypten die großen Pyramiden von Gizeh bereits standen. Auf dem eurasischen Festland war das Wollhaarmammut zu dieser Zeit seit Jahrtausenden verschwunden. Die Wrangelinsel war nicht der einzige späte Zufluchtsort: Auf der Sankt-Paul-Insel in der Beringsee überlebte eine Inselpopulation bis vor etwa 5600 Jahren. Eine 2016 in den Proceedings of the National Academy of Sciences erschienene Studie um Russell Graham stützte sich dafür unter anderem auf Sedimentbohrkerne aus einem See der Insel, in denen sich Mammut-DNA und Sporen von Pilzen fanden, die auf Dung wachsen. Das Team führt das Ende dieser Population auf schwindende Süßwasservorräte zurück.",
-    "## Was das Erbgut verrät",
-    "Seit sich alte DNA aus Knochen und Zähnen gewinnen lässt, können Forschende in die Erbanlagen dieser Tiere schauen. Rebekah Rogers und Montgomery Slatkin berichteten 2017 in PLOS Genetics, dass das Genom eines Mammuts von der Wrangelinsel auffällig viele schädliche Mutationen trug, etwa funktionslos gewordene Gene. Sie deuteten dies als Folge der geringen Populationsgröße, in der sich nachteilige Erbanlagen leichter anreichern. In kleinen Gruppen entscheidet oft der Zufall darüber, welche Erbanlagen an die nächste Generation weitergegeben werden, und die natürliche Auslese kann nachteilige Varianten weniger wirksam aussortieren. Diese Arbeit machte die Inselmammuts zu einem viel zitierten Beispiel für die genetischen Risiken kleiner Bestände.",
-    "## Von wenigen Gründertieren zu einer stabilen Herde",
-    "Ein genaueres Bild lieferte 2024 eine in der Zeitschrift Cell veröffentlichte Studie um Marianne Dehasque und Love Dalén vom Centre for Palaeogenetics in Stockholm. Das Team analysierte die Genome von 21 Mammuts aus den letzten rund 50.000 Jahren, darunter zahlreiche Tiere von der Wrangelinsel. Der Vergleich über einen so langen Zeitraum erlaubte es, die genetische Entwicklung der Population Schritt für Schritt nachzuzeichnen, statt nur eine Momentaufnahme zu sehen. Nach den Berechnungen ging die Inselpopulation auf höchstens etwa acht Tiere zurück. Innerhalb weniger Jahrhunderte wuchs sie dann auf rund 200 bis 300 Individuen an und blieb etwa 6000 Jahre lang in dieser Größenordnung stabil. Die Inzucht nahm erwartungsgemäß zu. Doch die Daten zeigen auch, dass besonders schwer schädliche Mutationen allmählich aus dem Erbgut verschwanden, weil Tiere mit solchen Anlagen sich seltener fortpflanzten. Leichter schädliche Mutationen sammelten sich dagegen an.",
-    "## Ein offenes Ende",
-    "Warum die letzten Mammuts schließlich verschwanden, ist nicht geklärt. Die Studie von 2024 fand keine Hinweise darauf, dass sich der genetische Zustand der Population kurz vor dem Aussterben noch einmal deutlich verschlechterte. Die Autorinnen und Autoren halten deshalb ein vergleichsweise rasches Ereignis für wahrscheinlich, etwa eine Krankheit, extreme Witterung oder eine Kombination solcher Faktoren, bei der eine kleine, genetisch verarmte Population wenig Spielraum hatte. Für die heutige Naturschutzforschung ist das eine nüchterne Lehre: Eine kleine Population kann sich nach einem Engpass erholen und lange bestehen. Ihre geringe genetische Vielfalt bleibt jedoch ein stilles Risiko, das sich erst zeigt, wenn die Bedingungen sich ändern. Die Mammuts der Wrangelinsel sind damit mehr als eine Kuriosität der Erdgeschichte. Sie sind ein Fallbeispiel, an dem sich ablesen lässt, was Jahrtausende der Isolation im Erbgut einer Art hinterlassen."
+    "Lange bevor der erste Dinosaurier über die Erde lief, krabbelten Trilobiten über den Meeresboden. Rund 270 Millionen Jahre lang gehörten sie zu den prägenden Tieren der Ozeane. Sie hinterließen Fossilien, die heute in Sammlungen auf der ganzen Welt liegen, und eine Besonderheit, die bis heute Fachleute für Optik beeindruckt: Augen mit Linsen aus Kalkspat.",
+    "## Drei Längsteile, ein Panzer",
+    "Der Name „Trilobit“ bedeutet „dreilappig“. Gemeint ist nicht die Gliederung von vorn nach hinten in Kopfschild, Rumpf und Schwanzschild, sondern die Teilung der Länge nach: Eine gewölbte Mittelachse wird links und rechts von je einem flacheren Seitenlappen begleitet. Trilobiten waren Gliederfüßer, also entfernte Verwandte heutiger Krebse, Spinnen und Insekten. Ihr Rückenpanzer war mit Kalk verstärkt, was erklärt, warum er so gut versteinerte. Wie andere Gliederfüßer mussten sie sich zum Wachsen häuten. Viele Fundstücke in Museen sind deshalb keine toten Tiere, sondern abgestreifte Hüllen. Ein einzelnes Tier konnte im Laufe seines Lebens also mehrere Fossilien hinterlassen.",
+    "## Eine lange Erfolgsgeschichte",
+    "Die ältesten Trilobiten stammen aus dem frühen Kambrium, vor gut 520 Millionen Jahren. Ihre größte Vielfalt erreichten sie im Kambrium und im Ordovizium. Beschrieben sind heute mehr als 20.000 Arten, von wenigen Millimetern kleinen Formen bis zu Tieren von mehreren Dezimetern Länge. Manche gruben im Schlamm, andere schwammen im offenen Wasser, wieder andere filterten Nahrung oder jagten kleinere Tiere. Viele konnten sich wie eine Assel einrollen und so die empfindliche Unterseite schützen; eingerollte Exemplare sind als Fossilien keine Seltenheit. Weil sich die Formen rasch veränderten und weit verbreitet waren, dienen Trilobiten bis heute als Leitfossilien: Mit ihrer Hilfe lassen sich Gesteinsschichten, vor allem aus dem Kambrium, zeitlich einordnen. Nach mehreren Aussterbewellen, vor allem im späten Devon, blieb nur noch eine Gruppe übrig, die Proetida. Mit dem großen Massenaussterben am Ende des Perm vor rund 252 Millionen Jahren verschwanden auch sie.",
+    "## Linsen aus Kristall",
+    "Das Bemerkenswerteste an Trilobiten sind ihre Augen. Wie Insekten hatten sie Facettenaugen, doch ihre Linsen bestanden aus Calcit, einem Mineral, das man auch als Kalkspat kennt. Calcit hat eine Tücke: Licht wird in ihm normalerweise doppelt gebrochen, ein Bild erscheint verdoppelt. Nur in einer Richtung, entlang der sogenannten optischen Achse des Kristalls, tritt dieser Effekt nicht auf. Bei Trilobiten waren die Kristalle so ausgerichtet, dass das Licht entlang dieser Achse eintrat. Die meisten Arten hatten Augen mit vielen dicht gepackten Linsen unter einer gemeinsamen Hornhaut. Eine Gruppe, die Phacopiden, besaß dagegen auffällig große, deutlich voneinander getrennte Linsen. Der Paläontologe Euan Clarkson und der Physiker Riccardo Levi-Setti zeigten 1975 in der Zeitschrift Nature, dass diese Linsen aus zwei Teilen bestanden. Ihre Form entsprach Konstruktionen, die René Descartes und Christiaan Huygens im 17. Jahrhundert beschrieben hatten, um die sphärische Aberration zu verringern, also die Unschärfe am Rand einer einfachen Linse. Nicht alle Trilobiten konnten sehen: Bei manchen Arten gingen die Augen im Lauf der Evolution wieder verloren.",
+    "## Beine, Fühler, Mund",
+    "Der harte Panzer versteinerte leicht, der weiche Rest fast nie. Beine und Fühler kennt man nur aus wenigen besonderen Fundstellen. Dazu gehören der kanadische Burgess-Schiefer, Beecher’s Trilobite Bed im US-Bundesstaat New York, wo Trilobiten in Pyrit erhalten sind, und der Hunsrückschiefer bei Bundenbach in Rheinland-Pfalz. Diese Funde zeigen, dass unter dem Panzer viele ähnlich gebaute, gegabelte Beine saßen: ein Ast zum Laufen, ein anderer mit fädigen Fortsätzen, der vermutlich der Atmung diente. Vorn trugen die Tiere ein Paar langer Fühler.",
+    "## Ein kambrisches Pompeji",
+    "Eine neuere Entdeckung hat dieses Bild noch einmal geschärft. Im Hohen Atlas in Marokko stieß ein Team um den Geologen Abderrazak El Albani auf Trilobiten, die vor etwa 509 Millionen Jahren in vulkanischer Asche eingeschlossen wurden. Die Asche bedeckte die Tiere offenbar so schnell, dass auch weiche Körperteile dreidimensional als Hohlformen erhalten blieben. Mit Computertomografie rekonstruierten die Forschenden Beine, Fühler und die Mundregion in bisher selten erreichter Genauigkeit. Veröffentlicht wurde die Arbeit 2024 in der Zeitschrift Science. Wegen der Parallele zum Ausbruch des Vesuv beschrieben die Beteiligten die Fundstelle als eine Art Pompeji der Trilobiten. Sie zeigt, wie viel ein einziger Glücksfall der Erhaltung zu einer Tiergruppe beitragen kann, die man seit über zwei Jahrhunderten zu kennen glaubte."
    ],
-   "source": "Vartanyan et al., Nature 1993; Graham et al., PNAS 2016; Rogers & Slatkin, PLOS Genetics 2017; Dehasque et al., Cell 2024",
+   "source": "Clarkson & Levi-Setti, Nature 1975; El Albani et al., Science 2024; Fortey, „Trilobite! Eyewitness to Evolution“ (2000)",
    "sources": [
     {
-     "title": "Vartanyan, Garutt & Sher: Holocene dwarf mammoths from Wrangel Island in the Siberian Arctic. Nature 362 (1993)",
+     "title": "Clarkson, E. N. K. & Levi-Setti, R. (1975): Trilobite eyes and the optics of Des Cartes and Huygens. Nature 254",
      "url": ""
     },
     {
-     "title": "Graham et al.: Timing and causes of mid-Holocene mammoth extinction on St. Paul Island, Alaska. PNAS 113 (2016)",
+     "title": "El Albani, A. et al. (2024): Rapid volcanic ash entombment reveals the 3D anatomy of Cambrian trilobites. Science",
      "url": ""
     },
     {
-     "title": "Rogers & Slatkin: Excess of genomic defects in a woolly mammoth on Wrangel Island. PLOS Genetics (2017)",
+     "title": "Fortey, R. (2000): Trilobite! Eyewitness to Evolution",
      "url": ""
-    },
-    {
-     "title": "Dehasque et al.: Temporal dynamics of woolly mammoth genome erosion prior to extinction. Cell (2024)",
-     "url": ""
-    },
-    {
-     "title": "UNESCO World Heritage: Natural System of Wrangel Island Reserve",
-     "url": "https://whc.unesco.org/en/list/1023"
     }
    ]
   },
-  "2026-12-09": {
+  "2026-12-23": {
    "topic": "fact",
    "tag": "Faktenkette",
-   "illu": "iceberg",
-   "accent": "#3fb6e0",
-   "headline": "Vom Eisberg zum Tennis auf dem Bildschirm",
-   "text": "Eine Kette, die mit gefrorenem Wasser im Nordatlantik beginnt und mit einem leuchtenden Punkt endet, der über ein Netz springt.",
-   "source": "Encyclopaedia Britannica; Encyclopedia Titanica; Nobelstiftung (nobelprize.org); Brookhaven National Laboratory; US Coast Guard / International Ice Patrol; IMO (SOLAS)",
+   "illu": "arch",
+   "accent": "#c98a4b",
+   "headline": "Von der römischen Kuppel zum Regenwurm",
+   "text": "Eine Reise von einem fast 1900 Jahre alten Betondach über einen atmenden Vulkan bis zu Charles Darwins letztem Buch.",
+   "source": "Seymour et al., Science Advances 2023 · Vitruv, De architectura · Lyell, Principles of Geology (1830) · Darwin, Journal of Researches (1839) und The Formation of Vegetable Mould (1881) · FitzRoy, Narrative of the Surveying Voyages, Bd. 2 (1839) · INGV Osservatorio Vesuviano · Encyclopaedia Britannica",
    "chain": [
     {
-     "title": "Was unter der Oberfläche liegt",
-     "text": "Eisberge sind Bruchstücke von Gletschern, also gefrorenes Süßwasser. Eis hat eine Dichte von rund 0,92 Gramm pro Kubikzentimeter, Meerwasser von etwa 1,025. Deshalb ragt nur rund ein Zehntel eines Eisbergs aus dem Wasser, der große Rest bleibt unsichtbar. Im Nordatlantik stammen die meisten Eisberge von den Gletschern Westgrönlands. Mit dem Labradorstrom treiben sie nach Süden, bis in die Schifffahrtsrouten zwischen Europa und Nordamerika."
+     "title": "Eine Kuppel ohne Stahl",
+     "text": "Das Pantheon in Rom entstand unter Kaiser Hadrian und wurde in den 120er-Jahren n. Chr. vollendet. Seine Kuppel hat einen Durchmesser von rund 43 Metern und enthält keinerlei Bewehrung, denn Stahl im Beton kannte die Antike nicht. Sie gilt bis heute als größte Kuppel aus unbewehrtem Beton. Die Baumeister verwendeten nach oben hin immer leichtere Zuschläge, im obersten Bereich auch Bimsstein, um das Gewicht zu verringern."
     },
     {
-     "title": "Eine Nacht im April",
-     "text": "Auf einer dieser Routen streifte die Titanic am 14. April 1912 gegen 23:40 Uhr Bordzeit einen Eisberg. Sie befand sich auf ihrer Jungfernfahrt von Southampton nach New York. Rund zwei Stunden und 40 Minuten später, gegen 2:20 Uhr am Morgen des 15. April, sank sie. Von den etwa 2200 Menschen an Bord kamen mehr als 1500 ums Leben. Die Rettungsboote hätten selbst voll besetzt nur für knapp 1200 Menschen gereicht."
+     "title": "Beton, der sich selbst repariert",
+     "text": "Warum römischer Beton so lange hält, untersuchte ein Team um Linda Seymour und Admir Masic vom MIT. In der Fachzeitschrift Science Advances berichteten sie 2023, dass kleine weiße Kalkklumpen im Material eine Rolle spielen. Sie entstanden vermutlich beim Mischen mit gebranntem Kalk. Dringt Wasser in einen Riss, löst sich Calcium aus den Klumpen und kristallisiert als Calciumcarbonat neu. So kann sich der Riss wieder schließen."
     },
     {
-     "title": "Notruf aus dem Funkraum",
-     "text": "Die beiden Funker Jack Phillips und Harold Bride waren nicht bei der Reederei White Star Line angestellt, sondern bei der Marconi-Gesellschaft. Phillips funkte das damals gebräuchliche Notsignal CQD und dann auch das neuere SOS, das 1906 auf einer internationalen Funkkonferenz in Berlin vereinbart worden war. Die Carpathia empfing den Ruf, eilte herbei und nahm rund 700 Überlebende aus den Rettungsbooten auf. Phillips selbst überlebte die Nacht nicht."
+     "title": "Staub aus Pozzuoli",
+     "text": "Ein zweiter Bestandteil war vulkanische Asche. Der römische Architekt Vitruv beschrieb in seinem Werk De architectura ein Pulver aus der Gegend von Baiae und des Vesuvs, das Mauerwerk sogar unter Wasser fest werden lässt. Benannt ist dieses Material nach der Hafenstadt Pozzuoli, dem antiken Puteoli: Puzzolane. Der Begriff ist heute ein Fachwort der Baustoffkunde für Stoffe, die zusammen mit Kalk und Wasser erhärten."
     },
     {
-     "title": "Eis unter Beobachtung",
-     "text": "Die Katastrophe hatte Folgen. Am 20. Januar 1914 wurde in London das erste Internationale Übereinkommen zum Schutz des menschlichen Lebens auf See unterzeichnet, kurz SOLAS. Es verlangte unter anderem Rettungsbootplätze für alle Menschen an Bord und sah eine Eisbeobachtung im Nordatlantik vor. Wegen des Ersten Weltkriegs trat es nie in Kraft, einzelne Regeln wurden aber dennoch umgesetzt. So entstand die Internationale Eispatrouille, die heute die US-Küstenwache betreibt. Gültig ist inzwischen das Übereinkommen SOLAS von 1974, das seither vielfach geändert wurde."
+     "title": "Ein Boden, der atmet",
+     "text": "Pozzuoli liegt in den Phlegräischen Feldern, einer großen vulkanischen Caldera westlich von Neapel. Der Boden dort hebt und senkt sich über Jahre hinweg, ein Vorgang, den man Bradyseismos nennt. Zwischen 1982 und 1984 stieg das Gelände um fast zwei Meter, tausende Menschen mussten ihre Häuser verlassen. Seit etwa 2005 hebt sich der Boden erneut, begleitet von zahlreichen kleinen Erdbeben, die das Vulkanobservatorium genau überwacht."
     },
     {
-     "title": "Ein geteilter Preis",
-     "text": "Dass Funk auf See Leben retten konnte, ging wesentlich auf Guglielmo Marconi zurück, dessen Gesellschaft die Funker der Titanic gestellt hatte. Marconi hatte in den 1890er-Jahren die drahtlose Telegrafie zur praktischen Anwendung gebracht. 1909 erhielt er dafür den Nobelpreis für Physik, allerdings nicht allein: Er teilte ihn mit dem deutschen Physiker Karl Ferdinand Braun. Gewürdigt wurden beide für ihre Beiträge zur Entwicklung der drahtlosen Telegrafie."
+     "title": "Löcher in Marmorsäulen",
+     "text": "Mitten in Pozzuoli stehen die Reste einer römischen Markthalle, des Macellum. Im 18. Jahrhundert hielt man sie für einen Serapis-Tempel, weil dort eine Statue dieses Gottes gefunden worden war. Drei hohe Marmorsäulen tragen in mehreren Metern Höhe ein breites Band aus Bohrlöchern. Sie stammen von Steindatteln, Muscheln der Gattung Lithophaga, die nur im Meerwasser leben. Die Säulen müssen also abgesunken, vom Meer überspült und wieder angehoben worden sein."
     },
     {
-     "title": "Die Röhre aus Straßburg",
-     "text": "Bekannt ist Braun heute vor allem für eine andere Erfindung. 1897 stellte er in Straßburg eine Kathodenstrahlröhre vor: Ein Elektronenstrahl trifft auf einen Leuchtschirm und erzeugt dort einen hellen Fleck, der sich mit einem Magnetfeld ablenken lässt. Im deutschen Sprachraum heißt sie bis heute Braunsche Röhre. Weiterentwickelt steckte das Prinzip jahrzehntelang in Fernsehgeräten und Computermonitoren, bis Flachbildschirme es verdrängten."
+     "title": "Ein Titelbild für die Geologie",
+     "text": "Diese Säulen wählte der schottische Geologe Charles Lyell als Frontispiz für den ersten Band seiner Principles of Geology, erschienen 1830. Für ihn waren sie ein sichtbarer Beleg dafür, dass sich die Erdoberfläche durch Kräfte verändert, die auch heute noch wirken, langsam und stetig, statt nur durch einmalige Katastrophen. Das Werk wurde zu einem der einflussreichsten Geologiebücher des 19. Jahrhunderts und prägte eine ganze Generation von Naturforschern."
     },
     {
-     "title": "Kurven auf dem Schirm",
-     "text": "Braun selbst wollte mit seiner Röhre zunächst etwas anderes erreichen: schnell wechselnde elektrische Ströme sichtbar machen. Aus dieser Idee entwickelte sich das Oszilloskop, das den Verlauf einer elektrischen Spannung als leuchtende Linie zeigt. Über Jahrzehnte war die Kathodenstrahlröhre das Herzstück solcher Messgeräte, an denen Generationen von Technikerinnen und Ingenieuren Signale ablasen. Im Jahr 1958 diente ein solches Oszilloskop plötzlich als Bildschirm für ein Spiel."
+     "title": "Lektüre für die Weltreise",
+     "text": "Einer dieser Naturforscher war der junge Charles Darwin. Als er Ende Dezember 1831 an Bord der HMS Beagle zu einer fast fünfjährigen Reise aufbrach, hatte er den ersten Band von Lyells Principles im Gepäck, ein Geschenk von Kapitän Robert FitzRoy. Den zweiten Band erhielt Darwin unterwegs in Südamerika. Lyells Blick auf die Erde als langsam veränderliches System prägte, wie Darwin auf der Reise Gesteine, Küsten und Landschaften deutete."
     },
     {
-     "title": "Tennis im Labor",
-     "text": "Im Oktober 1958 lud das Brookhaven National Laboratory auf Long Island zum Besuchertag. Der Physiker William Higinbotham wollte die Ausstellung lebendiger gestalten und baute mit dem Techniker Robert Dvorak „Tennis for Two“: Ein Analogrechner berechnete die Flugbahn eines Balls, ein kleines Oszilloskop zeigte den Tennisplatz von der Seite. Zwei Personen schlugen den Ball mit Drehknopf und Taste über das Netz. Das Gerät gilt als eines der frühesten Videospiele."
+     "title": "Ein Beben in Chile",
+     "text": "Am 20. Februar 1835 erlebte Darwin in der Gegend von Valdivia ein schweres Erdbeben, das die Stadt Concepción weitgehend zerstörte. Rund um die Bucht von Concepción hatte sich das Land danach nach Darwins Bericht um zwei bis drei Fuß gehoben. Auf der Insel Santa María maß FitzRoy noch mehr: acht bis über zehn Fuß, etwa zweieinhalb bis drei Meter. Dort hafteten faulige Miesmuscheln zehn Fuß über der Hochwasserlinie an den Felsen. Darwin sah darin eine Bestätigung von Lyells Ideen."
     },
     {
-     "title": "Vom Atom zum Ballspiel",
-     "text": "Higinbotham kam aus ganz anderer Arbeit. Im Zweiten Weltkrieg hatte er in Los Alamos die Elektronikgruppe des Manhattan-Projekts geleitet, das die ersten Atombomben entwickelte. Nach dem Krieg setzte er sich für Rüstungskontrolle ein und wurde erster Vorsitzender der Federation of American Scientists. Ein Patent auf sein Spiel meldete er nie an. So führt eine Linie vom Eis im Nordatlantik über einen Notruf bis zu einem Lichtpunkt, der über ein Netz springt."
+     "title": "Die Kraft der Regenwürmer",
+     "text": "Das letzte Buch, das Darwin veröffentlichte, erschien 1881 und handelte von Regenwürmern: The Formation of Vegetable Mould through the Action of Worms. Darin zeigte er, wie die Tiere Erde fressen, an der Oberfläche ablegen und Gegenstände so nach und nach eingraben. Als Beispiele beschrieb er auch römische Ruinen in England, etwa in Silchester und Wroxeter. Damit schließt sich der Kreis: Auch langsame Kräfte begraben am Ende römisches Mauerwerk."
     }
    ],
    "sources": [
     {
-     "title": "Nobelpreis für Physik 1909 – Guglielmo Marconi und Karl Ferdinand Braun (Nobelstiftung)",
-     "url": "https://www.nobelprize.org/prizes/physics/1909/summary/"
+     "title": "Seymour, L. M. et al.: Hot mixing: Mechanistic insights into the durability of ancient Roman concrete. Science Advances 9 (2023)",
+     "url": "https://www.science.org/doi/10.1126/sciadv.add1602"
     },
     {
-     "title": "The First Video Game? (Brookhaven National Laboratory)",
-     "url": "https://www.bnl.gov/about/history/firstvideo.php"
-    },
-    {
-     "title": "Encyclopaedia Britannica: Titanic; Iceberg; Karl Ferdinand Braun; Cathode-ray tube",
+     "title": "Vitruv: De architectura, Buch II",
      "url": ""
     },
     {
-     "title": "Encyclopedia Titanica (Zeitablauf des Untergangs)",
+     "title": "Lyell, Charles: Principles of Geology, Band 1 (1830)",
      "url": ""
     },
     {
-     "title": "International Ice Patrol (US Coast Guard)",
+     "title": "Darwin, Charles: Journal of Researches (1839)",
      "url": ""
     },
     {
-     "title": "International Convention for the Safety of Life at Sea (SOLAS), 1974 (IMO)",
+     "title": "FitzRoy, Robert: Narrative of the Surveying Voyages of His Majesty's Ships Adventure and Beagle, Band 2 (1839)",
      "url": ""
+    },
+    {
+     "title": "Darwin, Charles: The Formation of Vegetable Mould through the Action of Worms (1881)",
+     "url": ""
+    },
+    {
+     "title": "Encyclopaedia Britannica: Pantheon",
+     "url": "https://www.britannica.com/topic/Pantheon-building-Rome-Italy"
+    },
+    {
+     "title": "Darwin Correspondence Project",
+     "url": "https://www.darwinproject.ac.uk"
     }
    ]
   },
-  "2026-12-10": {
+  "2026-12-24": {
    "topic": "astro",
    "tag": "Deep Space Walk",
-   "illu": "station",
-   "accent": "#f2b33d",
-   "title": "Die Sonde, die die Sonne berührt",
+   "illu": "ring",
+   "accent": "#a678f0",
+   "title": "Ein Ring, wo keiner sein dürfte",
    "body": [
-    "Am Heiligabend 2024 war eine kleine Raumsonde auf sich allein gestellt. Während auf der Erde die Feiertage begannen, raste die Parker Solar Probe in rund 6,1 Millionen Kilometern Abstand an der Sonnenoberfläche vorbei, mit etwa 692.000 Kilometern pro Stunde. Kein menschengemachtes Objekt war je schneller, keines kam unserem Stern näher. Funkkontakt gab es während des Vorbeiflugs nicht. Erst am 26. Dezember (US-Ostküstenzeit) traf ein Signal ein: Die Sonde hatte den Vorbeiflug überstanden.",
-    "## Eine Idee, die beinahe abgelehnt wurde",
-    "Die Geschichte der Sonde beginnt Jahrzehnte früher mit einem jungen Physiker in Chicago. Eugene Parker sagte 1958 im Astrophysical Journal voraus, dass die Sonne ständig einen Strom geladener Teilchen ins All schleudert, der sich mit Überschallgeschwindigkeit ausbreitet. Er nannte ihn Sonnenwind. Die Gutachter hielten das für abwegig. Dass der Aufsatz trotzdem erschien, lag an Subrahmanyan Chandrasekhar, damals Herausgeber der Zeitschrift, der die Arbeit trotz der ablehnenden Gutachten annahm. Wenige Jahre später maß die Venussonde Mariner 2 den Sonnenwind tatsächlich. 2017 benannte die NASA ihre geplante Sonnenmission nach Parker. Zum ersten Mal trug eine NASA-Sonde den Namen eines lebenden Menschen. Parker verfolgte im August 2018 den Start in Cape Canaveral. Er starb 2022 im Alter von 94 Jahren.",
-    "## Hitzeschild und Umwege über die Venus",
-    "Zur Sonne zu fliegen ist schwieriger, als es klingt. Die Erde bewegt sich mit hoher Geschwindigkeit um die Sonne, und diesen Schwung muss eine Sonde größtenteils abbauen, um nach innen zu fallen. Parker nutzte dafür sieben Vorbeiflüge an der Venus, den letzten im November 2024. Jeder dieser Vorbeiflüge brachte die Umlaufbahn näher an die Sonne heran. Seitdem umrundet die Sonde unseren Stern in rund 88 Tagen. Geschützt wird sie von einem Hitzeschild aus Kohlenstoffverbundwerkstoff, gut elf Zentimeter dick. Auf seiner Vorderseite können Temperaturen von rund 1.400 Grad Celsius herrschen, während die Instrumente in seinem Schatten bei annähernd Zimmertemperatur arbeiten. Weil Signale von der Erde Minuten brauchen, steuert sich die Sonde in kritischen Momenten selbst und richtet den Schild eigenständig aus.",
-    "## Der Moment, in dem die Sonde die Sonne berührte",
-    "Die Sonne hat keine feste Oberfläche. Ihre äußere Atmosphäre, die Korona, geht allmählich in den Sonnenwind über. Als Grenze dient die sogenannte Alfvén-Fläche: Innerhalb von ihr sind Magnetfelder so stark, dass sie das Plasma noch an die Sonne binden. Außerhalb reißt sich der Wind los. Am 28. April 2021 tauchte Parker erstmals unter diese Grenze, in etwa 18,8 Sonnenradien Abstand vom Sonnenmittelpunkt. Ein Team um Justin Kasper beschrieb die Messungen 2021 in den Physical Review Letters. Die NASA sprach davon, dass eine Raumsonde damit erstmals die Sonne „berührt“ habe. Das Bild ist poetisch, aber es trifft einen physikalischen Kern: Die Sonde befand sich in magnetisch dominiertem Koronaplasma.",
-    "## Rätselhafte Haken im Magnetfeld",
-    "Schon bei den ersten Vorbeiflügen stieß die Sonde auf etwas Unerwartetes. Das Magnetfeld im Sonnenwind kehrte sich immer wieder abrupt um und schwang dann zurück, als hätte jemand eine Schlaufe in eine Linie gelegt. Die Forschenden nannten diese Strukturen „Switchbacks“, nach den Serpentinen auf Bergpfaden. Beschrieben wurden sie 2019 in zwei Arbeiten in Nature, eine unter Leitung von Stuart Bale, die andere unter Leitung von Justin Kasper. Woher die Haken stammen, ist noch nicht abschließend geklärt. Eine Arbeit von Bale und Kollegen in Nature 2023 deutet darauf hin, dass der schnelle Sonnenwind aus koronalen Löchern durch magnetische Umverbindung nahe der Sonnenoberfläche angetrieben wird, in einem Muster, das an die großräumige Konvektion der Sonne gekoppelt ist.",
-    "## Warum das alles zählt",
-    "Hinter der Mission stehen zwei alte Fragen. Die erste: Warum ist die Korona mit Temperaturen von über einer Million Grad so viel heißer als die sichtbare Sonnenoberfläche mit rund 5.500 Grad? Die zweite: Wie wird der Sonnenwind so stark beschleunigt? Antworten darauf sind mehr als Grundlagenforschung. Der Sonnenwind und Sonnenstürme prägen das Weltraumwetter, das Satelliten, Funkverbindungen und Stromnetze beeinträchtigen kann. Nach dem Rekordvorbeiflug vom Dezember 2024 folgten weitere ebenso nahe Passagen im März und Juni 2025. Im Juli 2025 veröffentlichte die NASA Aufnahmen der Kamera WISPR aus nächster Nähe, auf denen Strukturen im Sonnenwind zu sehen sind. Fast siebzig Jahre nachdem Eugene Parker den Sonnenwind gegen den Widerstand seiner Gutachter beschrieb, fliegt nun eine Sonde mit seinem Namen mitten hindurch."
+    "Wenn ein Stern für einige Sekunden hinter einem fernen Himmelskörper verschwindet, verrät sein Licht oft mehr, als ein direktes Foto zeigen könnte. Mit genau dieser Methode stieß ein internationales Forschungsteam auf etwas, das nach der gängigen Lehrbuchphysik so nicht vorkommen sollte: einen Ring um den Zwergplaneten Quaoar, weit außerhalb jener Zone, in der Ringe normalerweise bestehen bleiben. Die Arbeit erschien Anfang 2023 in der Fachzeitschrift Nature und hat seither eine lebhafte Diskussion darüber ausgelöst, wie Ringe entstehen und warum manche von ihnen nicht zu Monden zusammenwachsen.",
+    "## Ein ferner Eisbrocken",
+    "Quaoar gehört zu den transneptunischen Objekten, also zu den Himmelskörpern, die die Sonne jenseits der Neptunbahn umkreisen. Entdeckt wurde er 2002 von Chad Trujillo und Michael Brown am Palomar-Observatorium in Kalifornien. Mit einem Durchmesser von rund 1100 Kilometern ist er etwa halb so groß wie Pluto. Er zieht in einer Entfernung von rund 43 Astronomischen Einheiten um die Sonne, also mehr als vierzigmal so weit draußen wie die Erde. Seinen Namen trägt er nach einer Schöpfergestalt der Tongva, der indigenen Bevölkerung der Gegend um das heutige Los Angeles. Begleitet wird er von einem kleinen Mond namens Weywot.",
+    "Aus dieser Entfernung erscheint Quaoar selbst in großen Teleskopen nur als winziger Lichtpunkt. Feine Strukturen in seiner Umgebung lassen sich nicht direkt abbilden. Wer mehr wissen möchte, muss warten, bis der Zwergplanet von der Erde aus gesehen vor einem Hintergrundstern vorbeizieht.",
+    "## Schatten im Sternenlicht",
+    "Bei einer solchen Sternbedeckung wandert der Schatten des Himmelskörpers über die Erdoberfläche. Beobachter, die in diesem Streifen stehen, sehen den Stern kurz verlöschen. Aus dem genauen Zeitpunkt und der Dauer lässt sich die Form des verdeckenden Körpers rekonstruieren. Und wenn der Stern schon vor oder nach der eigentlichen Bedeckung kurz schwächer wird, deutet das auf Material in der Umgebung hin, etwa auf einen Ring.",
+    "Zwischen 2018 und 2021 verfolgten Fachleute und Amateurastronominnen und -astronomen mehrere solcher Ereignisse an Quaoar. Beteiligt waren unter anderem das Weltraumteleskop Cheops der europäischen Raumfahrtagentur ESA und das Gran Telescopio Canarias auf La Palma mit der schnellen Kamera HiPERCAM. Das Team um den brasilianischen Astronomen Bruno Morgado wertete die Daten aus und fand wiederholt kurze Einbrüche im Sternenlicht, die zu einem Ring passen. Auffällig war, dass der Ring nicht überall gleich dicht ist: An manchen Stellen dämpfte er das Licht deutlich, an anderen kaum.",
+    "## Die Roche-Grenze",
+    "Dass der Fund so überraschte, liegt an einem Konzept, das auf den französischen Mathematiker Édouard Roche im 19. Jahrhundert zurückgeht. Jeder Himmelskörper ist von einer Zone umgeben, innerhalb derer seine Gezeitenkräfte verhindern, dass sich lose Teilchen zu einem größeren Körper zusammenballen. Innerhalb dieser Roche-Grenze kann ein Ring daher dauerhaft bestehen. Außerhalb davon sollten sich die Teilchen nach gängigen Modellen in vergleichsweise kurzer Zeit zu einem Mond vereinigen. Die großen Ringe des Saturn halten sich an diese Regel.",
+    "Quaoars Ring tut es nicht. Er umkreist den Zwergplaneten in rund 4100 Kilometern Abstand vom Zentrum, das entspricht etwa 7,4 Quaoar-Radien. Die Roche-Grenze liegt nach der Abschätzung des Teams dagegen bei nur rund 1780 Kilometern. Der Ring befindet sich also mehr als doppelt so weit draußen, wie es für einen stabilen Ring erwartet würde.",
+    "## Mögliche Erklärungen",
+    "Eine eindeutige Antwort gibt es bisher nicht, aber mehrere Hinweise. Die Umlaufzeit der Ringteilchen steht in einem einfachen Zahlenverhältnis zur Rotation Quaoars: Während die Teilchen einmal um den Zwergplaneten laufen, dreht sich Quaoar dreimal um seine Achse. Außerdem liegt der Ring nahe einer 6:1-Resonanz mit dem Mond Weywot. Solche Resonanzen können Material in einer bestimmten Bahn halten und das Zusammenwachsen erschweren.",
+    "Hinzu kommt die Kälte. Laborversuche deuten darauf hin, dass Eisteilchen bei sehr tiefen Temperaturen elastischer zusammenstoßen, also eher voneinander abprallen, als aneinanderzuhaften. In den äußeren Bereichen des Sonnensystems könnte das die Bildung eines Mondes verzögern. Kurz nach der ersten Veröffentlichung beschrieb eine Gruppe um Chrystian Luciano Pereira im Fachjournal Astronomy & Astrophysics sogar einen zweiten, schwächeren Ring in etwa 2500 Kilometern Abstand, ebenfalls außerhalb der Roche-Grenze.",
+    "## Ringe an kleinen Welten",
+    "Quaoar ist nicht der erste kleine Himmelskörper mit Ringen. 2014 berichtete ein Team um Felipe Braga-Ribas in Nature von zwei Ringen um den Kentauren Chariklo, entdeckt ebenfalls bei einer Sternbedeckung. 2017 folgte in derselben Zeitschrift der Nachweis eines Rings um den Zwergplaneten Haumea durch ein Team um José Luis Ortiz. Auch Haumeas Ring liegt nahe einer Resonanz, bei der sich der Zwergplanet dreimal dreht, während die Ringteilchen ihn einmal umrunden.",
+    "Zusammen zeigen diese Funde, dass Ringe im äußeren Sonnensystem kein seltenes Kuriosum sind. Quaoar macht zudem deutlich, dass die Roche-Grenze eher eine Faustregel als ein festes Gesetz ist. Wie lange sein Ring schon besteht und ob er eines Tages doch zu einem Mond wird, lässt sich nur mit weiteren Sternbedeckungen klären. Jede davon liefert einige Sekunden Messzeit, und mit ihnen ein Stück mehr Verständnis einer kalten, fernen Welt."
    ],
-   "source": "Parker, ApJ 128, 664 (1958); Bale et al., Nature 576, 237 (2019); Kasper et al., Nature 576, 228 (2019); Kasper et al., Phys. Rev. Lett. 127, 255101 (2021); Bale et al., Nature 618, 252 (2023)",
+   "source": "Morgado, B. E. et al., „A dense ring of the trans-Neptunian object Quaoar outside its Roche limit“, Nature 614 (2023); Pereira, C. L. et al., „The two rings of (50000) Quaoar“, Astronomy & Astrophysics 673 (2023); Braga-Ribas, F. et al., Nature 508 (2014); Ortiz, J. L. et al., Nature 550 (2017)",
    "sources": [
     {
-     "title": "NASA: Parker Solar Probe mission page",
-     "url": "https://science.nasa.gov/mission/parker-solar-probe/"
-    },
-    {
-     "title": "Parker, E. N. (1958): Dynamics of the Interplanetary Gas and Magnetic Fields, ApJ 128, 664",
+     "title": "Morgado et al. (2023): A dense ring of the trans-Neptunian object Quaoar outside its Roche limit. Nature 614, 239–243",
      "url": ""
     },
     {
-     "title": "Kasper et al. (2021): Parker Solar Probe Enters the Magnetically Dominated Solar Corona, PRL 127, 255101",
+     "title": "Pereira et al. (2023): The two rings of (50000) Quaoar. Astronomy & Astrophysics 673, L4",
      "url": ""
     },
     {
-     "title": "Bale et al. (2019): Highly structured slow solar wind emerging from an equatorial coronal hole, Nature 576, 237",
+     "title": "Braga-Ribas et al. (2014): A ring system detected around the Centaur (10199) Chariklo. Nature 508, 72–75",
      "url": ""
     },
     {
-     "title": "Kasper et al. (2019): Alfvénic velocity spikes and rotational flows in the near-Sun solar wind, Nature 576, 228",
-     "url": ""
-    },
-    {
-     "title": "Bale et al. (2023): Interchange reconnection as the source of the fast solar wind within coronal holes, Nature 618, 252",
+     "title": "Ortiz et al. (2017): The size, shape, density and ring of the dwarf planet Haumea from a stellar occultation. Nature 550, 219–223",
      "url": ""
     }
    ]
   },
-  "2026-12-11": {
+  "2026-12-25": {
    "topic": "plant",
    "illu": "leaf",
    "accent": "#c98a4b",
-   "name": "Anis",
-   "latin": "Pimpinella anisum",
-   "effect": "Anisfrüchte werden traditionell bei leichten krampfartigen Magen-Darm-Beschwerden mit Blähungen sowie als schleimlösendes Mittel bei Husten im Rahmen einer Erkältung angewendet.",
-   "text": "Der Anis ist ein Doldenblütler aus dem östlichen Mittelmeerraum. Sein Aroma, das etwa die Springerle prägt, verdanken die Früchte vor allem dem trans-Anethol im ätherischen Öl. Mit dem Sternanis ist er trotz ähnlichen Duftes nicht verwandt. Wer auf Doldenblütler wie Sellerie, Fenchel oder Koriander oder auf Anethol überempfindlich reagiert, sollte Anis meiden. In Schwangerschaft und Stillzeit wird die arzneiliche Anwendung nicht empfohlen.",
+   "name": "Zimt (Ceylon-Zimt)",
+   "latin": "Cinnamomum verum",
+   "effect": "Zimtrinde wird traditionell bei leichten krampfartigen Magen-Darm-Beschwerden wie Völlegefühl und Blähungen angewendet.",
+   "text": "Zimt ist die getrocknete Rinde junger Triebe. Der Ceylon-Zimt stammt ursprünglich aus Sri Lanka. Der Ausschuss für pflanzliche Arzneimittel der EU (HMPC) führt Zimtrinde als traditionelles pflanzliches Arzneimittel bei leichten krampfartigen Magen-Darm-Beschwerden. Der günstigere Cassia-Zimt enthält deutlich mehr Cumarin, das in größeren Mengen bei empfindlichen Menschen die Leber schädigen kann. Das Bundesinstitut für Risikobewertung (BfR) rät deshalb zu maßvollem Verzehr. Für Schwangerschaft und Stillzeit fehlen ausreichende Sicherheitsdaten.",
    "sources": [
     {
-     "title": "European Medicines Agency (HMPC): Anisi fructus – pflanzliche Monographie zu Pimpinella anisum L., fructus",
-     "url": "https://www.ema.europa.eu/en/medicines/herbal/anisi-fructus"
-    },
-    {
-     "title": "Blaschek, W. (Hrsg.): Wichtl – Teedrogen und Phytopharmaka, 6. Auflage, Wissenschaftliche Verlagsgesellschaft Stuttgart, 2016",
+     "title": "EMA/HMPC: Community herbal monograph on Cinnamomum verum J. S. Presl, cortex (2011)",
      "url": ""
     },
     {
-     "title": "Wikipedia: Springerle",
-     "url": "https://de.wikipedia.org/wiki/Springerle"
+     "title": "Bundesinstitut für Risikobewertung: Fragen und Antworten zu Cumarin in Zimt und anderen Lebensmitteln",
+     "url": ""
     }
    ]
   },
-  "2026-12-12": {
+  "2026-12-26": {
    "topic": "sa",
-   "word": "Weltschmerz",
+   "word": "Hygge",
    "kind": "Substantiv",
-   "meaning": "Weltschmerz bezeichnet eine tiefe, oft schwermütige Traurigkeit über die Unzulänglichkeit der Welt und des eigenen Daseins in ihr.",
-   "origin": "Das Wort ist eine deutsche Zusammensetzung aus „Welt“ und „Schmerz“ und ist zuerst bei Jean Paul in seinem postum 1827 erschienenen Werk „Selina“ belegt.",
+   "meaning": "Eine Stimmung behaglicher Gemütlichkeit und Geborgenheit, oft verbunden mit Kerzenlicht, Wärme und dem Beisammensein mit vertrauten Menschen.",
+   "origin": "Aus dem Dänischen entlehnt, wo das Wort auf eine norwegische, letztlich altnordische Wurzel im Sinn von Wohlbefinden und Zufriedenheit zurückgeführt wird.",
    "sources": [
     {
-     "title": "DWDS – Digitales Wörterbuch der deutschen Sprache: Weltschmerz",
-     "url": "https://www.dwds.de/wb/Weltschmerz"
+     "title": "Online Etymology Dictionary: hygge",
+     "url": "https://www.etymonline.com/word/hygge"
     },
     {
-     "title": "Duden online: Weltschmerz",
-     "url": "https://www.duden.de/rechtschreibung/Weltschmerz"
-    },
-    {
-     "title": "Merriam-Webster Dictionary: weltschmerz",
-     "url": "https://www.merriam-webster.com/dictionary/weltschmerz"
-    }
-   ]
-  },
-  "2026-12-13": {
-   "topic": "so",
-   "text": "Der Strom des Wissens bewegt sich auf eine nicht-mechanische Wirklichkeit zu; das Universum beginnt mehr wie ein großer Gedanke auszusehen als wie eine große Maschine.",
-   "author": "James Jeans, britischer Physiker, Astronom und Mathematiker (1877–1946)",
-   "when": "1930 · The Mysterious Universe (deutsche Übersetzung nicht amtlich)",
-   "sources": [
-    {
-     "title": "James Jeans: The Mysterious Universe. Cambridge University Press, 1930",
+     "title": "Collins English Dictionary: Words of the Year 2016",
      "url": ""
     },
     {
-     "title": "Wikipedia: James Jeans",
-     "url": "https://en.wikipedia.org/wiki/James_Jeans"
+     "title": "Oxford Dictionaries: Word of the Year 2016 – Shortlist",
+     "url": ""
+    }
+   ]
+  },
+  "2026-12-27": {
+   "topic": "so",
+   "text": "In irgend einem abgelegenen Winkel des in zahllosen Sonnensystemen flimmernd ausgegossenen Weltalls gab es einmal ein Gestirn, auf dem kluge Thiere das Erkennen erfanden.",
+   "author": "Friedrich Nietzsche",
+   "when": "1873 · Über Wahrheit und Lüge im außermoralischen Sinne (unveröffentlicht hinterlassen; erstmals 1896 aus dem Nachlass herausgegeben)",
+   "sources": [
+    {
+     "title": "Friedrich Nietzsche: Über Wahrheit und Lüge im außermoralischen Sinne, in: Kritische Studienausgabe (KSA), Bd. 1, S. 875 ff., hg. von G. Colli und M. Montinari",
+     "url": ""
+    },
+    {
+     "title": "Kritische Studienausgabe (KSA), Bd. 14: Kommentar zu den Bänden 1–13, hg. von G. Colli und M. Montinari",
+     "url": ""
+    },
+    {
+     "title": "Nietzsche Source – Digitale Kritische Gesamtausgabe (eKGWB), WL-1",
+     "url": "http://www.nietzschesource.org/#eKGWB/WL-1"
+    },
+    {
+     "title": "Über Wahrheit und Lüge im außermoralischen Sinne – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C3%9Cber_Wahrheit_und_L%C3%BCge_im_au%C3%9Fermoralischen_Sinne"
     }
    ]
   }
